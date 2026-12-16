@@ -6,15 +6,23 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
 import { proof, proofDisclaimer } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SectionAurora } from "@/components/ui/SectionAurora";
 import { Button } from "@/components/ui/Button";
+import { Marquee } from "@/components/ui/Marquee";
 import { scrollToId } from "@/lib/utils";
+
+const proofRows = (() => {
+  const withIndex = proof.images.map((src, index) => ({ src, index }));
+  const mid = Math.ceil(withIndex.length / 2);
+  return [withIndex.slice(0, mid), withIndex.slice(mid)];
+})();
 
 function ProofCertCard({ src, onClick }: { src: string; onClick: () => void }) {
   return (
     <button
       type="button"
       onClick={onClick}
-      className="group relative block w-full overflow-hidden rounded-2xl border border-border bg-surface text-left transition-transform duration-300 hover:-translate-y-1 hover:border-green/50 sm:w-60"
+      className="group relative block w-48 shrink-0 overflow-hidden rounded-2xl border border-border bg-surface text-left transition-transform duration-300 hover:-translate-y-1 hover:border-green/50 sm:w-60"
     >
       <Image
         src={`/certs/${src}`}
@@ -126,36 +134,38 @@ function ProofLightbox({
 
 export function Proof() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
-  const [expanded, setExpanded] = useState(false);
-  const visible = expanded ? proof.images : proof.images.slice(0, 8);
 
   return (
-    <section className="relative overflow-hidden py-14 sm:py-24">
-      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:px-6 lg:flex-row lg:items-end lg:justify-between">
+    <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
+      <SectionAurora variant="left" />
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow={proof.eyebrow}
           title={proof.title}
           description={proof.description}
         />
-        <Button size="lg" className="shrink-0" onClick={() => scrollToId("cennik")}>
+        <Button size="lg" className="mt-8" onClick={() => scrollToId("cennik")}>
           {proof.cta}
         </Button>
       </div>
 
-      <div className="mx-auto mt-10 max-w-6xl px-4 sm:mt-14 sm:px-6">
-        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-          {visible.map((src, index) => (
-            <ProofCertCard key={src} src={src} onClick={() => setActiveIndex(index)} />
-          ))}
-        </div>
-        {!expanded && (
-          <div className="mt-6 text-center">
-            <Button variant="secondary" onClick={() => setExpanded(true)}>
-              Pokaż wszystkie ({proof.images.length})
-            </Button>
-          </div>
-        )}
-      </div>
+      <motion.div
+        className="relative mt-8 space-y-4 sm:mt-14"
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "-60px" }}
+        transition={{ duration: 0.5, ease: "easeOut" }}
+      >
+        {proofRows.map((row, rowIndex) => (
+          <Marquee key={rowIndex} reverse={rowIndex === 1}>
+            {row.map(({ src, index }) => (
+              <ProofCertCard key={src} src={src} onClick={() => setActiveIndex(index)} />
+            ))}
+          </Marquee>
+        ))}
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-bg to-transparent sm:w-32" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-bg to-transparent sm:w-32" />
+      </motion.div>
 
       <p className="mx-auto mt-8 max-w-2xl px-4 text-center text-xs leading-relaxed text-muted-2 sm:px-6">
         {proofDisclaimer}

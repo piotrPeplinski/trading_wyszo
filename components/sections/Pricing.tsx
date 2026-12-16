@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { Check, X } from "lucide-react";
 import {
   pricingPlans,
@@ -7,14 +8,19 @@ import {
   installmentsNote,
 } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SectionAurora } from "@/components/ui/SectionAurora";
 import { buttonClasses } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 
 type Plan = (typeof pricingPlans)[number];
 
-function PricingCard({ plan }: { plan: Plan }) {
+function PricingCard({ plan, index }: { plan: Plan; index: number }) {
   return (
-    <div
+    <motion.div
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-60px" }}
+      transition={{ duration: 0.5, delay: index * 0.12, ease: "easeOut" }}
       className={cn(
         "relative flex flex-col rounded-2xl border p-7",
         plan.highlight ? "glow-pulse border-green/60 bg-surface" : "border-border bg-surface"
@@ -73,25 +79,25 @@ function PricingCard({ plan }: { plan: Plan }) {
       >
         {plan.cta}
       </a>
-    </div>
+    </motion.div>
   );
 }
 
 export function Pricing() {
   return (
-    <section id="cennik" className="relative overflow-hidden py-14 sm:py-24">
+    <section id="cennik" className="relative overflow-hidden py-[2.1875rem] sm:py-24">
+      <SectionAurora variant="right" />
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Cennik"
           title="Jeden system, przejrzysta cena."
           description={installmentsNote}
-          align="center"
         />
       </div>
 
       <div className="mx-auto mt-8 grid max-w-6xl gap-6 px-4 sm:mt-14 sm:px-6 lg:grid-cols-3">
-        {pricingPlans.map((plan) => (
-          <PricingCard key={plan.name} plan={plan} />
+        {pricingPlans.map((plan, i) => (
+          <PricingCard key={plan.name} plan={plan} index={i} />
         ))}
       </div>
     </section>

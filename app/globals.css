@@ -408,19 +408,3 @@ body {
   background-color: rgba(12, 14, 12, 0.72);
   border-color: rgba(186, 255, 114, 0.16);
 }
-
-.hero-enter {
-  animation: heroEnter 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-@keyframes heroEnter {
-  from {
-    transform: translateY(12px);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-enter {
-    animation: none;
-  }
-}
