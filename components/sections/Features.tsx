@@ -15,6 +15,7 @@ export function Features() {
         <SectionHeading
           eyebrow="Co nas wyróżnia"
           title="Nie kolejny kanał z sygnałami."
+          accent="kanał z sygnałami."
           description="Pięć rzeczy, które realnie odróżniają JWFOREX od typowych społeczności tradingowych."
         />
 

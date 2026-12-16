@@ -26,10 +26,11 @@ export function Course() {
         <SectionHeading
           eyebrow="Kurs 4.0"
           title="Kompletny program nauki, a nie po prostu kolejna dawka nic nie wnoszącej wiedzy technicznej."
+          accent="Kompletny program nauki,"
           description="Od podstaw struktury rynku po przetestowane systemy SMC — wszystko poukładane w jedną ścieżkę nauki."
         />
 
-        <div className="mt-8 grid gap-5 sm:mt-14 sm:grid-cols-3">
+        <div className="mt-8 grid gap-5 sm:mt-14 sm:grid-cols-2">
           {courseModules.map((module, i) => {
             const Icon = icons[module.icon];
             return (
@@ -42,6 +43,7 @@ export function Course() {
                 href={module.href}
                 className={cn(
                   "relative overflow-hidden rounded-2xl border border-border bg-surface p-7",
+                  i === 0 && "border-green/40! sm:col-span-2 sm:p-10 shadow-[0_24px_70px_-36px_rgba(186,255,114,0.5)]",
                   module.href &&
                     "cursor-pointer transition-[border-color,box-shadow,translate] duration-300 hover:-translate-y-1 hover:border-green/60 hover:shadow-[0_0_32px_-8px] hover:shadow-green/40"
                 )}

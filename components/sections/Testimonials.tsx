@@ -39,6 +39,7 @@ export function Testimonials() {
         <SectionHeading
           eyebrow="Opinie"
           title="Co mówią członkowie społeczności."
+          accent="członkowie społeczności."
           description={testimonialsDisclaimer}
         />
       </div>

@@ -6,7 +6,7 @@ import { ArrowRight, ChevronDown } from "lucide-react";
 import { hero, site } from "@/content/site-content";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
-import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
+import { HeroVideo } from "@/components/sections/HeroVideo";
 import { scrollToId } from "@/lib/utils";
 
 const particles = [
@@ -30,7 +30,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-screen items-center overflow-hidden pt-24 pb-12 sm:pt-28 sm:pb-20"
+      className="relative overflow-hidden pt-28 pb-12 sm:pt-32 sm:pb-16"
     >
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div
@@ -88,7 +88,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-6 max-w-3xl font-display text-4xl font-bold leading-[1.1] text-ink sm:text-5xl md:text-6xl"
+          className="mt-6 max-w-4xl font-display text-4xl leading-[1.05] text-ink sm:text-5xl md:text-[4rem]"
         >
           {hero.headline.map((line, i) => (
             <span key={i} className="block">
@@ -127,26 +127,7 @@ export function Hero() {
           </a>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-10 grid w-full max-w-3xl grid-cols-2 gap-6 rounded-2xl border border-border bg-surface/50 p-6 backdrop-blur sm:mt-16 sm:grid-cols-4 sm:p-8"
-        >
-          {hero.stats.map((stat) => (
-            <div key={stat.label} className="flex flex-col items-center gap-1">
-              <div className="font-display text-2xl font-bold text-ink sm:text-3xl">
-                <AnimatedCounter
-                  value={stat.value}
-                  suffix={stat.suffix}
-                  decimals={stat.decimals ?? 0}
-                />
-              </div>
-              <span className="text-center text-xs text-muted sm:text-sm">{stat.label}</span>
-            </div>
-          ))}
-        </motion.div>
+        <HeroVideo />
       </div>
     </section>
   );

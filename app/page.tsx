@@ -4,7 +4,8 @@ import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { Features } from "@/components/sections/Features";
 import { Course } from "@/components/sections/Course";
-import { JournalVideo } from "@/components/sections/JournalVideo";
+import { StatsStrip } from "@/components/sections/StatsStrip";
+import { FinalCta } from "@/components/sections/FinalCta";
 import { MemberArea } from "@/components/sections/MemberArea";
 import { Proof } from "@/components/sections/Proof";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -17,15 +18,16 @@ export default function Home() {
       <Navbar />
       <main className="landing flex-1">
         <Hero />
+        <StatsStrip />
         <Proof />
         <Features />
-        <JournalVideo />
         <Course />
         <TrustBar />
         <MemberArea />
         <Testimonials />
         <Pricing />
         <FAQ />
+        <FinalCta />
       </main>
       <Footer />
     </>

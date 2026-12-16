@@ -142,6 +142,7 @@ export function Proof() {
         <SectionHeading
           eyebrow={proof.eyebrow}
           title={proof.title}
+          accent="fundowanych."
           description={proof.description}
         />
         <Button size="lg" className="mt-8" onClick={() => scrollToId("cennik")}>

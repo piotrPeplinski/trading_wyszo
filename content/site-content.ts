@@ -148,6 +148,7 @@ export const pricingPlans = [
     name: "Miesiąc",
     price: 499,
     period: "/ mies.",
+    pill: "30 dni dostępu",
     description: "Przetestuj grupę nie tracąc początkowej wpłaty.",
     highlight: false,
     includedCount: 5,
@@ -159,6 +160,7 @@ export const pricingPlans = [
     name: "3 Miesiące",
     price: 999,
     period: "/ 3 mies.",
+    pill: "ok. 333 PLN za miesiąc",
     description:
       "Najczęściej wybierany wariant - przedłuż na stale w dowolnym momencie.",
     highlight: true,
@@ -172,6 +174,7 @@ export const pricingPlans = [
     name: "Lifetime",
     price: 1999,
     period: "jednorazowo",
+    pill: "Bez odnawiania",
     description: "Dostęp bezterminowy, płacisz raz.",
     highlight: false,
     badge: "Najlepsza wartość",

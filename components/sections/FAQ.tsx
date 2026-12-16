@@ -14,6 +14,7 @@ export function FAQ() {
         <SectionHeading
           eyebrow="FAQ"
           title="Najczęstsze pytania."
+          accent="pytania."
           description="Wszystko, czego potrzebujesz, żeby podjąć świadomą decyzję."
         />
 

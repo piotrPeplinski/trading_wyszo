@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 interface SectionHeadingProps {
   eyebrow?: string;
   title: string;
+  accent?: string;
   description?: string;
   align?: "left" | "center";
   className?: string;
@@ -14,6 +15,7 @@ interface SectionHeadingProps {
 export function SectionHeading({
   eyebrow,
   title,
+  accent,
   description,
   align = "center",
   className,
@@ -35,8 +37,16 @@ export function SectionHeading({
           {eyebrow}
         </span>
       )}
-      <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
-        {title}
+      <h2 className="font-display text-3xl leading-[1.1] text-ink sm:text-[2.75rem]">
+        {accent && title.includes(accent) ? (
+          <>
+            {title.slice(0, title.indexOf(accent))}
+            <span className="accent">{accent}</span>
+            {title.slice(title.indexOf(accent) + accent.length)}
+          </>
+        ) : (
+          title
+        )}
       </h2>
       {description && (
         <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">

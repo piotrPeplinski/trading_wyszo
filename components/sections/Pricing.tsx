@@ -41,9 +41,13 @@ function PricingCard({ plan, index }: { plan: Plan; index: number }) {
       <p className="mt-1 text-sm text-muted">{plan.description}</p>
 
       <div className="mt-6 flex items-baseline gap-1.5">
-        <span className="font-display text-4xl font-bold text-ink">{plan.price} PLN</span>
+        <span className="font-display text-5xl font-extrabold tracking-tight text-ink xl:text-6xl">{plan.price}</span>
+        <span className="font-display text-lg font-bold text-ink">PLN</span>
         <span className="text-sm text-muted">{plan.period}</span>
       </div>
+      <p className="mt-3 rounded-full border border-green/30 bg-green/10 px-3 py-1.5 text-xs font-semibold text-green-ink">
+        {plan.pill}
+      </p>
 
       <ul className="mt-6 flex flex-1 flex-col gap-3">
         <li className="flex items-start gap-2 text-sm text-ink/85">
@@ -91,6 +95,7 @@ export function Pricing() {
         <SectionHeading
           eyebrow="Cennik"
           title="Jeden system, przejrzysta cena."
+          accent="przejrzysta cena."
           description={installmentsNote}
         />
       </div>
