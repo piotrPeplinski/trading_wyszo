@@ -40,6 +40,17 @@ export const hero = {
 };
 
 
+export const heroVideo = {
+  title: "Zobacz, jak grupa wygląda w środku.",
+  label: "Film: JW Trading od środka",
+  poster: "/video/grupa-poster.jpg",
+  sources: {
+    desktop: "/video/grupa-1080.mp4",
+    mobile: "/video/grupa-720.mp4",
+  },
+};
+
+
 export const journalVideo = {
   title: "Zobacz, jak działa Dziennik Tradera.",
   label: "Film: Dziennik Tradera",
