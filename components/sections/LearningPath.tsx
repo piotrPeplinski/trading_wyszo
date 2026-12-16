@@ -23,11 +23,11 @@ export const LearningPath = () => (
         ))}
       </ol>
 
-      <div className="mt-6 rounded-2xl border border-green/30 bg-green/10 p-6 sm:p-8 lg:mt-12 lg:flex lg:items-center lg:gap-10">
-        <h3 className="font-display text-xl font-bold text-ink sm:text-2xl lg:w-2/5">
+      <div className="mx-auto mt-6 max-w-3xl rounded-2xl border border-border bg-surface p-6 text-center sm:p-10 lg:mt-14">
+        <h3 className="font-display text-xl font-bold text-ink sm:text-2xl">
           {learningPath.outcomeTitle}
         </h3>
-        <p className="mt-3 leading-relaxed text-muted lg:mt-0 lg:w-3/5">
+        <p className="mt-3 leading-relaxed text-muted">
           {learningPath.outcome}
         </p>
       </div>
