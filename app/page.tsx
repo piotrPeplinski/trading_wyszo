@@ -1,11 +1,10 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
-import { TrustBar } from "@/components/sections/TrustBar";
 import { Features } from "@/components/sections/Features";
-import { Course } from "@/components/sections/Course";
+import { LearningPath } from "@/components/sections/LearningPath";
+import { CursorGlow } from "@/components/ui/CursorGlow";
 import { StatsStrip } from "@/components/sections/StatsStrip";
-import { MemberArea } from "@/components/sections/MemberArea";
 import { Proof } from "@/components/sections/Proof";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Pricing } from "@/components/sections/Pricing";
@@ -14,15 +13,14 @@ import { FAQ } from "@/components/sections/FAQ";
 export default function Home() {
   return (
     <>
+      <CursorGlow />
       <Navbar />
       <main className="landing flex-1">
         <Hero />
         <StatsStrip />
+        <LearningPath />
         <Proof />
         <Features />
-        <Course />
-        <TrustBar />
-        <MemberArea />
         <Testimonials />
         <Pricing />
         <FAQ />

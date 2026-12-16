@@ -454,3 +454,17 @@ body:has(.landing) .btn-shine.bg-green {
   --color-gold: #5f9f0f;
   --color-gold-ink: #477e00;
 }
+
+.cursor-glow {
+  position: fixed;
+  left: -170px;
+  top: -170px;
+  z-index: 40;
+  width: 340px;
+  height: 340px;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(closest-side, rgba(186, 255, 114, 0.11), rgba(186, 255, 114, 0.04) 55%, transparent);
+  transition: opacity 0.3s ease;
+}

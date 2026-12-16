@@ -4,8 +4,7 @@ export const site = {
   community: "400+ traderów w społeczności",
   nav: [
     { label: "Strona główna", href: "#top" },
-    { label: "Kurs 4.0", href: "#kurs" },
-    { label: "Środek", href: "#srodek" },
+    { label: "Jak to działa", href: "#kurs" },
     { label: "Cennik", href: "#cennik" },
     { label: "FAQ", href: "#faq" },
     { label: "Dziennik Tradera", href: "/journal" },
@@ -25,6 +24,11 @@ export const hero = {
     "Naucz się zaawansowanych konceptów Smart Money, poznaj moją strategię, zadawaj mi pytania bez ograniczeń i bądź częścią spójnej, aktywnej społeczności.",
   ctaPrimary: "Dołącz do JWFOREX",
   ctaSecondary: "Zobacz, jak to działa",
+  highlights: [
+    "Płacisz raz, to nie subskrypcja",
+    "Odpowiadam zwykle w 20–30 minut",
+    "Bez sygnałów, uczysz się tradować sam",
+  ],
   stats: [
     {
       value: 2022,
@@ -39,37 +43,26 @@ export const hero = {
   ],
 };
 
-export const trustPoints = [
-  "Brak sprzedaży sygnałów",
-  "Smart Money Concepts",
-  "Mentoring bez limitu pytań",
-  "Transparentny cennik",
-  "Community na Discordzie",
-  "Analizy codziennie",
-  "Kurs 4.0 od podstaw",
-];
-
 export const comparisonRows = [
   {
-    without:
-      "Kupujesz gotowe sygnały i nie rozumiesz dlaczego wchodzisz w pozycję",
-    with: "Poznajesz moją strategię, pełny plan tradingowy i umiesz samodzielnie wykonać analizę od A do Z",
+    without: "Dostajesz sygnały i jesteś uzależniony od innego tradera",
+    with: "Uczysz się całego procesu i tradujesz samodzielnie",
   },
   {
-    without: "Na pytanie czekasz dniami, jeśli w ogóle dostaniesz odpowiedź",
-    with: "Mentoring bez limitu pytań, odpowiedź zwykle w 20–30 minut",
+    without: "Masz porozrzucaną wiedzę, która nie składa się w strategię",
+    with: "Przechodzisz jeden system od A do Z, od podstaw po modele wejścia",
   },
   {
-    without: "Rozrzucone materiały bez spójnej ścieżki nauki",
-    with: "Program ‘Mistrzostwo SMC’ - 240 stron czystej wiedzy, krok po kroku",
+    without: "Na odpowiedź czekasz dniami albo nie dostajesz jej wcale",
+    with: "Odpowiadam codziennie od 9 do 17, praktycznie zawsze w 20–30 minut",
   },
   {
-    without: "Ukryte opłaty, płatne wartości premium i ciągłe zmiany cen",
-    with: "Transparentny cennik — przy przedłużeniu dopłacasz tylko różnicę",
+    without: "Na kanałach jest miks analiz i narzędzi z różnych grup",
+    with: "Spójna społeczność, w której wszyscy pracują na tym samym systemie",
   },
   {
-    without: "Dołączasz do nowej grupy bez doświadczenia mentora",
-    with: "Grupa jest prowadzona od 2022 roku, od kiedy przeszkoliłem ponad 500 osób",
+    without: "Subskrypcja, którą opłacasz bez końca",
+    with: "Płatność jednorazowa, a do dostępu lifetime dopłacasz tylko różnicę",
   },
 ];
 
@@ -84,54 +77,42 @@ export const journalVideo = {
   },
 };
 
-export const courseModules = [
-  {
-    icon: "PlayCircle",
-    title: "Pełen program nauki",
-    description:
-      "Pełna ścieżka nauki od podstaw struktury rynku po zaawansowane koncepty SMC, krok po kroku, w ogromnych detalach.",
-  },
-  {
-    icon: "BookOpen",
-    title: "Dziennik Tradera",
-    href: "/journal",
-    description:
-      "Zaawansowane, inteligentne narzędzie do wnikliwej analizy swojego tradingu.",
-  },
-  {
-    icon: "BookOpen",
-    title: "Program ‘Mistrzostwo SMC’",
-    description:
-      "240 stron czystej wiedzy. Mental tradera, zaawansowane koncepty SMC, gotowe modele wejścia, typowe błędy i wiele więcej",
-  },
-];
-
-export const memberAreas = [
-  {
-    icon: "LineChart",
-    title: "Moja sekcja",
-    description:
-      "Analizy rynku na żywo, omówienia moich pozycji (zyskownych i stratnych), masa case studies i lekcji, których stale przybywa.",
-  },
-  {
-    icon: "Users",
-    title: "Sekcja członka",
-    description:
-      "Wstawiaj własne analizy, zadawaj nielimitowane pytania, dyskutuj z innymi członkami grupy, pochwal się take profitem i zanotuj popełniony błąd!",
-  },
-  {
-    icon: "Repeat",
-    title: "Te same koncepty - różne zastosowanie",
-    description:
-      "Moje metody mogą być zastosowane do szybkiego scalpingu jak i pasywnego swing tradingu. Każda osoba może je wykorzystać tak, jak tego potrzebuje.",
-  },
-  {
-    icon: "Globe2",
-    title: "Wiele rynków",
-    description:
-      "Strategia działa na forex, kryptowalutach, surowcach i indeksach — jedne zasady, różne instrumenty.",
-  },
-];
+export const learningPath = {
+  eyebrow: "Jak to działa",
+  title: "Od zera do tradowania moim systemem.",
+  accent: "moim systemem.",
+  description:
+    "To nie jest zbiór luźnych materiałów. Każdy element grupy prowadzi do jednego celu: żebyś umiał samodzielnie używać mojego systemu.",
+  steps: [
+    {
+      icon: "BookOpen",
+      title: "Uczysz się systemu",
+      description:
+        "Kurs 4.0 i Program ‘Mistrzostwo SMC’ (240 stron). Od struktury rynku po gotowe modele wejścia, od A do Z.",
+    },
+    {
+      icon: "MessagesSquare",
+      title: "Pracujesz ze mną",
+      description:
+        "Pytasz, kiedy chcesz i ile chcesz. Odpowiadam codziennie od 9 do 17, praktycznie zawsze w 20–30 minut.",
+    },
+    {
+      icon: "LineChart",
+      title: "Patrzysz, jak ja to robię",
+      description:
+        "Każdego dnia wrzucam swoje analizy, a do tego case studies z moich pozycji, zyskownych i stratnych.",
+    },
+    {
+      icon: "Users",
+      title: "Wdrażasz to w grupie",
+      description:
+        "Wstawiasz własne analizy w spójnej społeczności. Bez materiałów i narzędzi z innych grup, wszyscy pracują na tym samym systemie.",
+    },
+  ],
+  outcomeTitle: "Nie dostajesz sygnałów. Dostajesz umiejętność.",
+  outcome:
+    "Uczę całego procesu, żebyś sam znajdował i prowadził swoje pozycje. Nie uzależniasz się od innego tradera, a to, czego się nauczysz, zostaje z Tobą na lata.",
+};
 
 // Wspólna lista benefitów — każdy plan zaznacza, które ma aktywne (reszta pokazana przekreślona).
 // Dziennik Tradera jest w każdym planie — etykieta per plan (pole `journal`).
@@ -148,8 +129,8 @@ export const pricingPlans = [
   {
     name: "Miesiąc",
     price: 499,
-    period: "/ mies.",
-    pill: "30 dni dostępu",
+    period: "za 30 dni",
+    pill: "Płatność jednorazowa",
     description: "Przetestuj grupę. Jeśli zostaniesz na stałe, dopłacisz tylko różnicę.",
     highlight: false,
     includedCount: 5,
@@ -160,8 +141,8 @@ export const pricingPlans = [
   {
     name: "3 miesiące",
     price: 999,
-    period: "/ 3 mies.",
-    pill: "ok. 333 PLN za miesiąc",
+    period: "za 3 miesiące",
+    pill: "Płatność jednorazowa · ok. 333 PLN za miesiąc",
     description:
       "Najczęściej wybierany wariant - przedłuż na stałe w dowolnym momencie.",
     highlight: true,
@@ -175,7 +156,7 @@ export const pricingPlans = [
     name: "Lifetime",
     price: 1999,
     period: "jednorazowo",
-    pill: "Bez odnawiania",
+    pill: "Płacisz raz, masz na zawsze",
     description: "Dostęp bezterminowy, płacisz raz.",
     highlight: false,
     badge: "Najlepsza wartość",
@@ -264,6 +245,11 @@ export const testimonialsDisclaimer =
 
 export const faqs = [
   {
+    question: "Czy to jest subskrypcja?",
+    answer:
+      "Nie. Każdy plan to płatność jednorazowa i nic nie pobiera się automatycznie. Jeśli zaczniesz od krótszego planu i będziesz chciał zostać na zawsze, dopłacasz tylko różnicę do dostępu lifetime.",
+  },
+  {
     question: "Na jakich rynkach działa strategia?",
     answer:
       "Zasady SMC, których uczę, mają zastosowanie na forex, kryptowalutach, surowcach oraz indeksach — mechanika rynku jest wspólna, zmienia się tylko instrument.",
@@ -286,7 +272,7 @@ export const faqs = [
   {
     question: "Jak szybko dostanę odpowiedź od mentora?",
     answer:
-      "Typowy czas odpowiedzi w społeczności to 20–30 minut w ciągu dnia. Pytania zadajesz bez limitu.",
+      "Odpowiadam codziennie od 9 do 17, praktycznie zawsze w ciągu 20–30 minut. Rzadko trwa to dłużej. Pytania zadajesz bez limitu.",
   },
   {
     question: "Czy mogę zapłacić w ratach?",
