@@ -510,3 +510,24 @@ body:has(.landing) .btn-shine.bg-green {
 [data-theme="light"] .landing .bg-border\/40 {
   background-color: #e4e8ef;
 }
+
+/* Górny pasek: kolory zależne od motywu. */
+:root {
+  --nav-bg: rgb(10 10 10 / 0.95);
+  --nav-border: #2f3431;
+  --nav-text: #a7ada6;
+  --nav-ink: #f1f3ef;
+  --nav-hover: #191c1a;
+  --nav-accent: #baff72;
+  --nav-shadow: rgb(0 0 0 / 0.2);
+}
+
+[data-theme="light"] {
+  --nav-bg: rgb(255 255 255 / 0.95);
+  --nav-border: #c9cfdb;
+  --nav-text: #454e61;
+  --nav-ink: #0a0c12;
+  --nav-hover: #eef0f6;
+  --nav-accent: #356000;
+  --nav-shadow: rgb(10 12 18 / 0.1);
+}
