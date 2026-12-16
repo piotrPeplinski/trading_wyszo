@@ -16,7 +16,7 @@ export function Features() {
           eyebrow="Co mnie wyróżnia"
           title="Nie kolejny kanał z sygnałami."
           accent="kanał z sygnałami."
-          description="Pięć rzeczy, które realnie odróżniają JWFOREX od typowych społeczności tradingowych."
+          description="Pięć rzeczy, które realnie odróżniają JW Trading od typowych społeczności tradingowych."
         />
 
         <motion.div
@@ -30,13 +30,13 @@ export function Features() {
             <div className="flex items-center justify-center gap-1 border-b border-r border-border bg-red/10 px-2.5 py-2 sm:gap-2 sm:px-5 sm:py-4">
               <X size={18} className="text-red" />
               <span className="text-sm font-semibold text-red sm:text-base">
-                Bez JWFOREX
+                Bez JW Trading
               </span>
             </div>
             <div className="flex items-center justify-center gap-1 border-b border-border bg-green/10 px-2.5 py-2 sm:gap-2 sm:px-5 sm:py-4">
               <Check size={18} className="text-green-ink" />
               <span className="text-sm font-semibold text-green-ink sm:text-base">
-                Z JWFOREX
+                Z JW Trading
               </span>
             </div>
           </div>

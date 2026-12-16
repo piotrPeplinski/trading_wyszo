@@ -26,7 +26,7 @@ function ProofCertCard({ src, onClick }: { src: string; onClick: () => void }) {
     >
       <Image
         src={`/certs/${src}`}
-        alt="Certyfikat i wypłata członka społeczności JWFOREX"
+        alt="Certyfikat i wypłata członka społeczności JW Trading"
         width={480}
         height={600}
         className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -116,7 +116,7 @@ function ProofLightbox({
           >
             <Image
               src={`/certs/${proof.images[index]}`}
-              alt="Certyfikat i wypłata członka społeczności JWFOREX"
+              alt="Certyfikat i wypłata członka społeczności JW Trading"
               width={1200}
               height={1200}
               className="max-h-[85vh] w-auto object-contain"

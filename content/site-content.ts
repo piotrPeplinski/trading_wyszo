@@ -22,7 +22,7 @@ export const hero = {
   shimmerWord: "systemowo.",
   subheadline:
     "Naucz się zaawansowanych konceptów Smart Money, poznaj moją strategię, zadawaj mi pytania bez ograniczeń i bądź częścią spójnej, aktywnej społeczności.",
-  ctaPrimary: "Dołącz do JWFOREX",
+  ctaPrimary: "Dołącz do JW Trading",
   ctaSecondary: "Zobacz, jak to działa",
   highlights: [
     "Płacisz raz, to nie subskrypcja",
@@ -88,7 +88,7 @@ export const learningPath = {
       icon: "BookOpen",
       title: "Uczysz się systemu",
       description:
-        "Kurs 4.0 i Program ‘Mistrzostwo SMC’ (240 stron). Od struktury rynku po gotowe modele wejścia, od A do Z.",
+        "Kurs 4.0 i e-book ‘Mistrzostwo SMC’ (240 stron). Od struktury rynku po gotowe modele wejścia, od A do Z.",
     },
     {
       icon: "MessagesSquare",
@@ -117,11 +117,10 @@ export const learningPath = {
 // Wspólna lista benefitów — każdy plan zaznacza, które ma aktywne (reszta pokazana przekreślona).
 // Dziennik Tradera jest w każdym planie — etykieta per plan (pole `journal`).
 export const planBenefits = [
-  "Program ‘Mistrzostwo SMC’",
+  "E-book ‘Mistrzostwo SMC’",
   "Mentoring",
   "Codzienne analizy na żywo",
   "Dostęp do aktywnej grupy",
-  "E-book ze strategią",
   "Konsultacja 1:1",
 ];
 
@@ -133,7 +132,7 @@ export const pricingPlans = [
     pill: "Płatność jednorazowa",
     description: "Przetestuj grupę. Jeśli zostaniesz na stałe, dopłacisz tylko różnicę.",
     highlight: false,
-    includedCount: 5,
+    includedCount: 4,
     journal: "Dziennik Tradera - dostęp na 30 dni",
     cta: "Dołącz teraz",
     url: "https://jwforex.pl/product/dostep-miesiac-do-grupy-jw-trading/",
@@ -147,7 +146,7 @@ export const pricingPlans = [
       "Najczęściej wybierany wariant - przedłuż na stałe w dowolnym momencie.",
     highlight: true,
     badge: "Popularne",
-    includedCount: 5,
+    includedCount: 4,
     journal: "Dziennik Tradera - dostęp na 90 dni",
     cta: "Dołącz teraz",
     url: "https://jwforex.pl/product/dostep-3-miesiace-do-grupy-jw-trading/",
@@ -160,7 +159,7 @@ export const pricingPlans = [
     description: "Dostęp bezterminowy, płacisz raz.",
     highlight: false,
     badge: "Najlepsza wartość",
-    includedCount: 6,
+    includedCount: 5,
     journal: "Dziennik Tradera - dostęp na stałe",
     cta: "Dołącz teraz",
     url: "https://jwforex.pl/product/dostep-lifetime-do-grupy-jw-trading/",
@@ -171,14 +170,14 @@ export const pricingNote =
   "Ważne! Dołączając na miesiąc lub 3 miesiące nie musisz martwić się o wyrzucenie pieniędzy w błoto. Przedłużenie dostępu na stałe będzie Cię kosztować jedynie różnicę cen względem planu, który wybierzesz, a nie całą kwotę dostępu.";
 
 export const installmentsNote =
-  "Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
+  "Ceny są zwolnione z VAT. Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
 
 export const proof = {
   eyebrow: "Dowody",
   title: "Dziesiątki traderów fundowanych.",
   description:
     "Moi kursanci regularnie zdają wyzwania fundowane i odbierają realne wypłaty — to nie przypadkowe wygrane, tylko efekt konsekwentnego trzymania się systemu, którego uczę.",
-  cta: "Dołącz do JWFOREX",
+  cta: "Dołącz do JW Trading",
   images: [
     "1.png",
     "2.png",
