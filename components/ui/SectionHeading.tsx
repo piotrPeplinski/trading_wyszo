@@ -15,7 +15,7 @@ export function SectionHeading({
   eyebrow,
   title,
   description,
-  align = "left",
+  align = "center",
   className,
 }: SectionHeadingProps) {
   return (

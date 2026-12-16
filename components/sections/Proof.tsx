@@ -138,7 +138,7 @@ export function Proof() {
   return (
     <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
       <SectionAurora variant="left" />
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-3xl px-4 text-center sm:px-6">
         <SectionHeading
           eyebrow={proof.eyebrow}
           title={proof.title}
