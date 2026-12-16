@@ -17,12 +17,12 @@ export default function Home() {
       <Navbar />
       <main className="landing flex-1">
         <Hero />
+        <TrustBar />
+        <Course />
+        <MemberArea />
+        <JournalVideo />
         <Proof />
         <Features />
-        <JournalVideo />
-        <Course />
-        <TrustBar />
-        <MemberArea />
         <Testimonials />
         <Pricing />
         <FAQ />

@@ -1,57 +1,35 @@
-"use client";
-
-import { motion } from "framer-motion";
-import { LineChart, Users, Repeat, Globe2, type LucideIcon } from "lucide-react";
 import { memberAreas } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SectionAurora } from "@/components/ui/SectionAurora";
+import { memberIcons } from "@/components/sections/constants";
 
-const icons: Record<string, LucideIcon> = {
-  LineChart,
-  Users,
-  Repeat,
-  Globe2,
-};
+export const MemberArea = () => (
+  <section id="srodek" className="py-14 sm:py-24">
+    <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <SectionHeading
+        eyebrow="W środku"
+        title="Wszystko w jednym miejscu."
+        description="Nie tylko kurs — codzienne analizy, spójne community i możliwość codziennej pracy ze mną."
+        className="lg:sticky lg:top-28 lg:self-start"
+      />
 
-export function MemberArea() {
-  return (
-    <section id="srodek" className="relative overflow-hidden py-[2.1875rem] sm:py-24">
-      <SectionAurora variant="left" />
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionHeading
-          eyebrow="W środku"
-          title="Wszystko w jednym miejscu."
-          description="Nie tylko kurs — codzienne analizy, spójne community i możliwość codziennej pracy ze mną."
-        />
-
-        <div className="mt-8 grid gap-5 sm:mt-14 sm:grid-cols-2">
-          {memberAreas.map((area, i) => {
-            const Icon = icons[area.icon];
-            return (
-              <motion.div
-                key={area.title}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
-                transition={{ duration: 0.5, delay: (i % 2) * 0.12 }}
-                className="flex items-start gap-4 rounded-2xl border border-border bg-surface p-6"
-              >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green/10 text-green-ink">
-                  <Icon size={22} />
-                </span>
-                <div>
-                  <h3 className="font-display text-base font-semibold text-ink">
-                    {area.title}
-                  </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted">
-                    {area.description}
-                  </p>
-                </div>
-              </motion.div>
-            );
-          })}
-        </div>
-      </div>
-    </section>
-  );
-}
+      <ul className="divide-y divide-border border-y border-border">
+        {memberAreas.map((area) => {
+          const Icon = memberIcons[area.icon];
+          return (
+            <li key={area.title} className="flex items-start gap-5 py-7">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green/10 text-green-ink">
+                <Icon size={22} />
+              </span>
+              <div>
+                <h3 className="font-display text-lg font-semibold text-ink">{area.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted sm:text-base">
+                  {area.description}
+                </p>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  </section>
+);

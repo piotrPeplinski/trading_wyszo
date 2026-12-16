@@ -1,28 +1,21 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { X, Check } from "lucide-react";
 import { comparisonRows } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SectionAurora } from "@/components/ui/SectionAurora";
 import { cn } from "@/lib/utils";
 
-export function Features() {
+export const Features = () => {
   return (
-    <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
-      <SectionAurora variant="right" />
-      <div className="mx-auto max-w-5xl px-4 sm:px-6">
+    <section className="relative overflow-hidden py-14 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Co nas wyróżnia"
           title="Nie kolejny kanał z sygnałami."
           description="Pięć rzeczy, które realnie odróżniają JWFOREX od typowych społeczności tradingowych."
         />
 
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-60px" }}
-          transition={{ duration: 0.6 }}
+        <div
           className="mt-8 overflow-hidden rounded-2xl border border-border bg-surface sm:mt-14"
         >
           <div className="grid grid-cols-2">
@@ -42,12 +35,8 @@ export function Features() {
 
           <div className="divide-y divide-border">
             {comparisonRows.map((row, i) => (
-              <motion.div
+              <div
                 key={row.with}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-40px" }}
-                transition={{ duration: 0.4, delay: i * 0.08 }}
                 className={cn("grid grid-cols-2", i % 2 === 1 && "bg-bg-soft/40")}
               >
                 <div className="flex items-center gap-1.5 border-r border-border px-2.5 py-2.5 sm:gap-3 sm:px-5 sm:py-5">
@@ -62,11 +51,11 @@ export function Features() {
                     {row.with}
                   </span>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );
-}
+};

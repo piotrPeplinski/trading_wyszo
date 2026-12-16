@@ -1,8 +1,6 @@
 import { Star } from "lucide-react";
 import { testimonials, testimonialsDisclaimer } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SectionAurora } from "@/components/ui/SectionAurora";
-import { Marquee } from "@/components/ui/Marquee";
 
 function TestimonialCard({
   testimonial,
@@ -10,7 +8,7 @@ function TestimonialCard({
   testimonial: (typeof testimonials)[number];
 }) {
   return (
-    <div className="w-80 shrink-0 rounded-2xl border border-border bg-surface p-6">
+    <div className="mb-4 break-inside-avoid rounded-2xl border border-border bg-surface p-6">
       <div className="flex items-center gap-1 text-gold-ink">
         {Array.from({ length: testimonial.rating }).map((_, i) => (
           <Star key={i} size={14} fill="currentColor" strokeWidth={0} />
@@ -33,8 +31,7 @@ function TestimonialCard({
 
 export function Testimonials() {
   return (
-    <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
-      <SectionAurora variant="right" />
+    <section className="relative overflow-hidden py-14 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Opinie"
@@ -43,12 +40,10 @@ export function Testimonials() {
         />
       </div>
 
-      <div className="mt-8 sm:mt-14">
-        <Marquee>
+      <div className="mx-auto mt-10 max-w-6xl columns-1 gap-4 px-4 sm:mt-14 sm:columns-2 sm:px-6 lg:columns-3">
           {testimonials.map((t) => (
             <TestimonialCard key={t.initials + t.role} testimonial={t} />
           ))}
-        </Marquee>
       </div>
     </section>
   );
