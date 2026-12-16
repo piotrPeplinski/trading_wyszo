@@ -478,3 +478,35 @@ body:has(.landing) .btn-shine.bg-green {
 .opinions:has(.opinion-tab:nth-of-type(6) input:checked) .opinion-slide:nth-of-type(6) {
   display: block;
 }
+
+/* ---------- Landing: kontrast w trybie jasnym ----------
+   Limonka na bieli znika, więc ramki, tła ikon i poświaty biorą ciemniejszą zieleń.
+   Przyciski .btn-shine mają własny limonkowy gradient i zostają bez zmian. */
+:root:has(.landing)[data-theme="light"] {
+  --color-border: #c9cfdb;
+  --color-muted: #454e61;
+  --color-muted-2: #535c6f;
+  --color-green-ink: #356000;
+  --color-gold: #4f8a00;
+  --color-gold-ink: #356000;
+  --ambient-glow:
+    radial-gradient(80% 60% at 70% 20%, rgba(79, 138, 0, 0.07), transparent),
+    linear-gradient(rgba(10, 12, 18, 0.065) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(90deg, rgba(10, 12, 18, 0.065) 1px, transparent 1px) 0 0 / 56px 56px;
+}
+
+[data-theme="light"] .landing {
+  --color-green: #4f8a00;
+}
+
+[data-theme="light"] .landing .bg-green:not(.btn-shine) {
+  color: #fff;
+}
+
+[data-theme="light"] .landing .text-shimmer {
+  text-shadow: none;
+}
+
+[data-theme="light"] .landing .bg-border\/40 {
+  background-color: #e4e8ef;
+}
