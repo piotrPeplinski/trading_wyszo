@@ -35,13 +35,13 @@ export function Navbar() {
     >
       <div
         className={cn(
-          "mx-auto flex max-w-7xl items-center justify-between rounded-2xl border px-4 transition-all duration-300 sm:px-6",
+          "mx-auto flex max-w-7xl items-center justify-between rounded-2xl xl:grid xl:grid-cols-[1fr_auto_1fr] border px-4 transition-all duration-300 sm:px-6",
           scrolled
             ? "border-[#2f3431] bg-[#0a0a0a]/95 py-2 shadow-lg shadow-black/20 backdrop-blur-md"
             : "border-transparent bg-[#0a0a0a]/95 py-3 backdrop-blur-md"
         )}
       >
-        <a href={anchorBase + "#top"} className="flex items-center">
+        <a href={anchorBase + "#top"} className="flex items-center xl:justify-self-start">
           <Image
             src="/jw-logo-mark.png"
             alt={site.brand}
@@ -75,7 +75,7 @@ export function Navbar() {
           )}
         </nav>
 
-        <div className="hidden items-center gap-3 xl:flex">
+        <div className="hidden items-center gap-3 xl:flex xl:justify-self-end">
           <ThemeToggle className="border-[#2f3431] text-[#a7ada6] hover:text-[#f1f3ef]" />
           <Button size="md" onClick={goToPricing}>
             Dołącz teraz

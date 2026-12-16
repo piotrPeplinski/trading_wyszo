@@ -2,8 +2,8 @@
 
 import { motion } from "framer-motion";
 import { ArrowRight, ChevronDown } from "lucide-react";
-import { hero, site } from "@/content/site-content";
-import { Badge } from "@/components/ui/Badge";
+import { hero } from "@/content/site-content";
+import { HeroPerks } from "@/components/sections/HeroPerks";
 import { Button } from "@/components/ui/Button";
 import { HeroVideo } from "@/components/sections/HeroVideo";
 import { HeroHighlights } from "@/components/sections/HeroHighlights";
@@ -60,9 +60,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
         >
-          <Badge>
-            {hero.badge} · {site.tagline}
-          </Badge>
+          <HeroPerks />
         </motion.div>
 
         <motion.h1

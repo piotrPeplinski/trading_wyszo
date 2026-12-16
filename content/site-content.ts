@@ -4,7 +4,7 @@ export const site = {
   community: "400+ traderów w społeczności",
   nav: [
     { label: "Strona główna", href: "#top" },
-    { label: "Jak to działa", href: "#kurs" },
+    { label: "Jak to działa?", href: "#kurs" },
     { label: "Cennik", href: "#cennik" },
     { label: "FAQ", href: "#faq" },
     { label: "Dziennik Tradera", href: "/journal" },
@@ -17,7 +17,7 @@ export const site = {
 };
 
 export const hero = {
-  badge: "Kurs 4.0 już dostępny",
+  perks: ["Szybkie odpowiedzi", "Spójna grupa", "Analizy rynku", "Kurs od A do Z"],
   headline: ["Wreszcie masz mentora,", "który Ci odpisuje."],
   shimmerWord: "który Ci odpisuje.",
   subheadline:
@@ -47,7 +47,6 @@ export const hero = {
 export const journalVideo = {
   title: "Zobacz, jak działa Dziennik Tradera.",
   label: "Film: Dziennik Tradera",
-  disclaimer: "Trading wiąże się z ryzykiem utraty kapitału. Wyniki nie są gwarantowane.",
   poster: "/video/dziennik-poster.jpg",
   sources: {
     desktop: "/video/dziennik-1080.mp4",
@@ -142,46 +141,16 @@ export const proofDisclaimer =
   "Certyfikaty i wypłaty pochodzą od członków społeczności i mają charakter poglądowy. Trading wiąże się z ryzykiem utraty kapitału — wyniki nie są gwarantowane.";
 
 export const testimonials = [
-  {
-    initials: "K",
-    name: "Kamil",
-    quote:
-      "To, co najbardziej cenię w Twoim podejściu, to właśnie prostota. Zasady są jasne, konkretne i nie pozostawiają miejsca na zbędne interpretacje.",
-  },
-  {
-    initials: "M",
-    name: "Magdalena",
-    quote:
-      "Miałam dziś godzinną konsultację z JW. Jestem mega zadowolona. […] Przerobiliśmy 7 moich analiz, które wysłałam i omówiliśmy je od dechy do dechy - serio to rozwiało wszystkie moje wątpliwości.",
-  },
-  {
-    initials: "A",
-    name: "Aga",
-    quote:
-      "Kurs jest konkretny, dobrze ułożony i prowadzony w sposób, który nawet kompletnie zielonym pozwala zrozumieć trading bez przerostu formy nad treścią.",
-  },
-  {
-    initials: "D",
-    name: "Damian",
-    quote:
-      "Na początku kursu wszystko wydawało mi się skomplikowane i niełatwe do zrozumienia, ale nie ma szans, żeby nie ogarnąć tego wszystkiego z taką społecznością jaka tu jest.",
-  },
-  {
-    initials: "A",
-    name: "agat",
-    quote:
-      "Jestem na grupie już prawie drugi miesiąc i widzę spory progres u siebie, zarówno jeśli chodzi o czytanie z wykresów, dostrzeganie rzeczy istotnych dla strategii oraz mental.",
-  },
-  {
-    initials: "S",
-    name: "sliwka_TP",
-    quote:
-      "Krótko mówiąc każdy kto chce zająć się tradingiem powinien trafić na takiego mentora jak Ty!",
-  },
+  { src: "/landing/opinia-kamil.webp", alt: "Opinia Kamila", width: 1190, height: 529 },
+  { src: "/landing/opinia-magdalena.webp", alt: "Opinia Magdaleny", width: 1173, height: 206 },
+  { src: "/landing/opinia-aga.webp", alt: "Opinia Agi", width: 1177, height: 356 },
+  { src: "/landing/opinia-damian.webp", alt: "Opinia Damiana", width: 1198, height: 187 },
+  { src: "/landing/opinia-agat.webp", alt: "Opinia agat", width: 1206, height: 197 },
+  { src: "/landing/opinia-sliwka.webp", alt: "Opinia sliwka_TP", width: 1188, height: 173 },
 ];
 
 export const testimonialsDisclaimer =
-  "Opinie członków z naszego Discorda, niektóre skrócone. Trading wiąże się z ryzykiem utraty kapitału, wyniki nie są gwarantowane.";
+  "Screeny prosto z naszego Discorda. Trading wiąże się z ryzykiem utraty kapitału, wyniki nie są gwarantowane.";
 
 export const faqs = [
   {
@@ -260,7 +229,7 @@ export const noSignals = {
 };
 
 export const system = {
-  eyebrow: "Jak to działa",
+  eyebrow: "Jak to działa?",
   title: "Pytasz, uczysz się, patrzysz, wdrażasz.",
   accent: "wdrażasz.",
   description: "Pięć rzeczy, na których stoi ta grupa.",
@@ -269,11 +238,20 @@ export const system = {
     description:
       "Kurs 4.0 i e-book ‘Mistrzostwo SMC’ (240 stron). Te same zasady do scalpingu i do swingu, na forexie, krypto, surowcach i indeksach.",
     steps: [
-      "Mental i zarządzanie ryzykiem",
+      "Ważne podstawy tradingu",
+      "Odpowiedni mental w tradingu",
+      "Realia tradingowe",
+      "Przechylanie szali prawdopodobieństw",
+      "Zarządzanie ryzykiem",
+      "Journaling",
       "Struktura rynku",
-      "Supply & demand i liquidity",
-      "Koncepty SMC i modele wejścia",
-      "Plan tradingowy i przykłady pozycji",
+      "Strefy supply & demand",
+      "Liquidity",
+      "Istotne dodatki",
+      "Koncepty SMC",
+      "Style tradingowe i proces analizy",
+      "Plan tradingowy",
+      "Przykłady pozycji",
     ],
   },
   response: {
@@ -282,36 +260,38 @@ export const system = {
       "Pytasz, o co chcesz i ile chcesz. W większości grup na odpowiedź się czeka, u mnie praktycznie zawsze masz ją w pół godziny.",
     time: "20–30",
     unit: "minut do odpowiedzi",
-    chat: {
-      question:
-        "Pytanie o poprawność strefy supply, czy na tej świecy jest okej i ma sens, jeśli cena nie zrobi BoS, tylko wróci do tego miejsca?",
-      asker: "A",
-      chart: "/landing/pytanie-wykres.webp",
-      delay: "4 minuty później",
-      mentor: "JW FOREX",
-      answer:
-        "strefa supply to nie musi byc przeciwna swieczka, w tym wypadku ta czerwona swieca przed imb jest twoja strefa supply.",
-      caption: "Prawdziwa rozmowa z naszego Discorda",
+    image: {
+      src: "/landing/odpowiedz.webp",
+      alt: "Pytanie członka grupy o strefę supply i odpowiedź JW po 4 minutach",
+      width: 1161,
+      height: 492,
     },
+    delay: "Odpowiedź po 4 minutach",
   },
   analyses: {
     title: "Moje analizy, codziennie",
     description: "Każdego dnia widzisz, jak czytam rynek i stosuję to, czego Cię uczę.",
-    days: ["Pn", "Wt", "Śr", "Cz", "Pt", "So", "Nd"],
+    image: {
+      src: "/landing/analiza.webp",
+      alt: "Analiza EUR/USD H1 z Discorda JW Trading",
+      width: 620,
+      height: 394,
+    },
   },
   caseStudies: {
     title: "Case studies z moich pozycji",
     description: "Rozkładam własne trade’y na części. Te stratne też.",
-    items: [
-      { label: "Zyskowna", note: "dlaczego zadziałała", win: true },
-      { label: "Stratna", note: "gdzie był błąd", win: false },
-    ],
+    image: {
+      src: "/landing/case-study.webp",
+      alt: "Case study: EUR/NZD +3.5R i GBP/JPY zakończone stop lossem",
+      width: 431,
+      height: 343,
+    },
   },
   community: {
     title: "Jedna, spójna społeczność",
     description:
       "Żadnych analiz ani narzędzi z innych grup. Wszyscy mówią tym samym językiem i pracują na tym samym systemie.",
-    center: "Jeden system",
-    nodes: ["Analizy członków", "Pytania do JW", "Take profity", "Popełnione błędy"],
+    nodes: ["Pytania do JW", "Wykresy JW", "Analizy członków", "Case studies", "Take profity", "Popełnione błędy"],
   },
 };

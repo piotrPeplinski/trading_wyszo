@@ -1,50 +1,23 @@
 import { testimonials, testimonialsDisclaimer } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionAurora } from "@/components/ui/SectionAurora";
-import { Marquee } from "@/components/ui/Marquee";
+import { TestimonialShot } from "@/components/sections/TestimonialShot";
 
-function TestimonialCard({
-  testimonial,
-}: {
-  testimonial: (typeof testimonials)[number];
-}) {
-  return (
-    <div className="w-80 shrink-0 rounded-2xl border border-border bg-surface p-6">
-      <p className="text-xs leading-relaxed text-ink/90 sm:text-sm">
-        &ldquo;{testimonial.quote}&rdquo;
-      </p>
-      <div className="mt-5 flex items-center gap-3">
-        <span className="flex h-9 w-9 items-center justify-center rounded-full bg-green/15 text-xs font-semibold text-green-ink sm:text-sm">
-          {testimonial.initials}
-        </span>
-        <div>
-          <p className="text-[11px] text-muted sm:text-xs">{testimonial.name}</p>
-        </div>
-      </div>
+export const Testimonials = () => (
+  <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
+    <SectionAurora variant="right" />
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <SectionHeading
+        eyebrow="Opinie"
+        title="Co mówią członkowie społeczności."
+        accent="członkowie społeczności."
+        description={testimonialsDisclaimer}
+      />
     </div>
-  );
-}
-
-export function Testimonials() {
-  return (
-    <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
-      <SectionAurora variant="right" />
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <SectionHeading
-          eyebrow="Opinie"
-          title="Co mówią członkowie społeczności."
-          accent="członkowie społeczności."
-          description={testimonialsDisclaimer}
-        />
-      </div>
-
-      <div className="mt-8 sm:mt-14">
-        <Marquee>
-          {testimonials.map((t) => (
-            <TestimonialCard key={t.name} testimonial={t} />
-          ))}
-        </Marquee>
-      </div>
-    </section>
-  );
-}
+    <div className="mx-auto mt-8 flex max-w-5xl flex-col gap-4 px-4 sm:mt-14 sm:px-6">
+      {testimonials.map((image) => (
+        <TestimonialShot key={image.src} image={image} />
+      ))}
+    </div>
+  </section>
+);

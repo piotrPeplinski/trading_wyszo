@@ -15,7 +15,7 @@ export const BentoCard = ({ title, description, className, children }: BentoCard
       className
     )}
   >
-    <div aria-hidden className="flex min-h-40 flex-1 flex-col justify-center">
+    <div className="flex min-h-40 flex-1 flex-col justify-center">
       {children}
     </div>
     <h3 className="mt-6 font-display text-xl font-semibold text-ink">{title}</h3>

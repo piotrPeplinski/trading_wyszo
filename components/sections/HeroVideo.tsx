@@ -11,6 +11,5 @@ export const HeroVideo = () => (
       />
     </div>
     <p className="mt-4 text-sm text-muted">{journalVideo.title}</p>
-    <p className="mt-1 text-xs text-muted-2">{journalVideo.disclaimer}</p>
   </div>
 );

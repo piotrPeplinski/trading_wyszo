@@ -38,8 +38,8 @@ function PricingCard({ plan, index }: { plan: Plan; index: number }) {
         </span>
       )}
 
-      <h3 className="font-display text-lg font-semibold text-ink">{plan.name}</h3>
-      <p className="mt-1 text-sm text-muted">{plan.description}</p>
+      <h3 className="font-display text-3xl font-bold tracking-tight text-green-ink">{plan.name}</h3>
+      <p className="mt-2 text-sm text-muted">{plan.description}</p>
 
       <div className="mt-6 flex items-baseline gap-1.5">
         <span className="font-display text-5xl font-extrabold tracking-tight text-ink xl:text-6xl">{plan.price}</span>

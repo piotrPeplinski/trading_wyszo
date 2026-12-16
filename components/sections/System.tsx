@@ -3,8 +3,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BentoCard } from "@/components/sections/BentoCard";
 import { CourseVisual } from "@/components/sections/CourseVisual";
 import { ResponseCard } from "@/components/sections/ResponseCard";
-import { AnalysesVisual } from "@/components/sections/AnalysesVisual";
-import { CaseStudiesVisual } from "@/components/sections/CaseStudiesVisual";
+import { ShotVisual } from "@/components/sections/ShotVisual";
 import { CommunityVisual } from "@/components/sections/CommunityVisual";
 
 export const System = () => (
@@ -22,10 +21,10 @@ export const System = () => (
           <CourseVisual />
         </BentoCard>
         <BentoCard {...system.analyses} className="lg:col-span-3">
-          <AnalysesVisual />
+          <ShotVisual image={system.analyses.image} />
         </BentoCard>
         <BentoCard {...system.caseStudies} className="lg:col-span-3">
-          <CaseStudiesVisual />
+          <ShotVisual image={system.caseStudies.image} />
         </BentoCard>
         <BentoCard {...system.community} className="lg:col-span-3">
           <CommunityVisual />
