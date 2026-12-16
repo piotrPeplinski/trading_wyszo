@@ -281,6 +281,13 @@ export const system = {
       "Pytasz, o co chcesz i ile chcesz. W większości grup na odpowiedź się czeka, u mnie praktycznie zawsze masz ją w pół godziny.",
     time: "20–30",
     unit: "minut do odpowiedzi",
+    chat: {
+      question: "Dobrze zaznaczyłem ten order block?",
+      asker: "Ty",
+      delay: "24 minuty później",
+      mentor: "JWFOREX",
+      answer: "Prawie. Weź ten niżej, ten wyżej jest już zmitygowany. Poza tym dobra analiza.",
+    },
   },
   analyses: {
     title: "Moje analizy, codziennie",

@@ -2,7 +2,7 @@ import { system } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BentoCard } from "@/components/sections/BentoCard";
 import { CourseVisual } from "@/components/sections/CourseVisual";
-import { ResponseVisual } from "@/components/sections/ResponseVisual";
+import { ResponseCard } from "@/components/sections/ResponseCard";
 import { AnalysesVisual } from "@/components/sections/AnalysesVisual";
 import { CaseStudiesVisual } from "@/components/sections/CaseStudiesVisual";
 import { CommunityVisual } from "@/components/sections/CommunityVisual";
@@ -17,9 +17,7 @@ export const System = () => (
         description={system.description}
       />
       <div className="mt-10 grid gap-5 sm:mt-14 lg:grid-cols-6">
-        <BentoCard {...system.response} className="border-green/50 shadow-[0_0_60px_-24px] shadow-green/60 lg:col-span-6">
-          <ResponseVisual />
-        </BentoCard>
+        <ResponseCard />
         <BentoCard {...system.course} className="lg:col-span-3">
           <CourseVisual />
         </BentoCard>
