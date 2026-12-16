@@ -143,44 +143,45 @@ export const proofDisclaimer =
 
 export const testimonials = [
   {
-    initials: "K.",
-    role: "Członek społeczności · 8 miesięcy",
-    rating: 5,
+    initials: "K",
+    name: "Kamil",
     quote:
-      "Zanim tu trafiłem, zmieniałem strategię co miesiąc. Teraz mam jeden system i konsekwentnie go trzymam.",
+      "To, co najbardziej cenię w Twoim podejściu, to właśnie prostota. Zasady są jasne, konkretne i nie pozostawiają miejsca na zbędne interpretacje.",
   },
   {
-    initials: "M.",
-    role: "Członek społeczności · 1 rok",
-    rating: 5,
+    initials: "M",
+    name: "Magdalena",
     quote:
-      "Odpowiedzi na pytania dostaję naprawdę szybko. To robi ogromną różnicę, kiedy utknę na wykresie.",
+      "Miałam dziś godzinną konsultację z JW. Jestem mega zadowolona. […] Przerobiliśmy 7 moich analiz, które wysłałam i omówiliśmy je od dechy do dechy - serio to rozwiało wszystkie moje wątpliwości.",
   },
   {
-    initials: "P.",
-    role: "Członek społeczności · 5 miesięcy",
-    rating: 5,
+    initials: "A",
+    name: "Aga",
     quote:
-      "Podobał mi się brak presji na kupowanie sygnałów. Uczę się czytać rynek sam, nie kopiuję niczyich transakcji.",
+      "Kurs jest konkretny, dobrze ułożony i prowadzony w sposób, który nawet kompletnie zielonym pozwala zrozumieć trading bez przerostu formy nad treścią.",
   },
   {
-    initials: "A.",
-    role: "Członek społeczności · 3 miesiące",
-    rating: 5,
+    initials: "D",
+    name: "Damian",
     quote:
-      "Kurs 4.0 poukładał mi wiedzę, którą miałem porozrzucaną z dziesiątek filmów na YouTube.",
+      "Na początku kursu wszystko wydawało mi się skomplikowane i niełatwe do zrozumienia, ale nie ma szans, żeby nie ogarnąć tego wszystkiego z taką społecznością jaka tu jest.",
   },
   {
-    initials: "D.",
-    role: "Członek społeczności · 10 miesięcy",
-    rating: 5,
+    initials: "A",
+    name: "agat",
     quote:
-      "Przejrzysty cennik i brak ukrytych kosztów przy upgrade zdecydowały, że w ogóle zostałem dłużej niż miesiąc.",
+      "Jestem na grupie już prawie drugi miesiąc i widzę spory progres u siebie, zarówno jeśli chodzi o czytanie z wykresów, dostrzeganie rzeczy istotnych dla strategii oraz mental.",
+  },
+  {
+    initials: "S",
+    name: "sliwka_TP",
+    quote:
+      "Krótko mówiąc każdy kto chce zająć się tradingiem powinien trafić na takiego mentora jak Ty!",
   },
 ];
 
 export const testimonialsDisclaimer =
-  "Opinie mają charakter poglądowy i ilustrują typowe doświadczenia członków społeczności. Trading wiąże się z ryzykiem utraty kapitału — wyniki nie są gwarantowane.";
+  "Opinie członków z naszego Discorda, niektóre skrócone. Trading wiąże się z ryzykiem utraty kapitału, wyniki nie są gwarantowane.";
 
 export const faqs = [
   {
@@ -268,11 +269,11 @@ export const system = {
     description:
       "Kurs 4.0 i e-book ‘Mistrzostwo SMC’ (240 stron). Te same zasady do scalpingu i do swingu, na forexie, krypto, surowcach i indeksach.",
     steps: [
+      "Mental i zarządzanie ryzykiem",
       "Struktura rynku",
-      "Koncepty SMC",
-      "Modele wejścia",
-      "Typowe błędy",
-      "Mental tradera",
+      "Supply & demand i liquidity",
+      "Koncepty SMC i modele wejścia",
+      "Plan tradingowy i przykłady pozycji",
     ],
   },
   response: {
@@ -282,11 +283,15 @@ export const system = {
     time: "20–30",
     unit: "minut do odpowiedzi",
     chat: {
-      question: "Dobrze zaznaczyłem ten order block?",
-      asker: "Ty",
-      delay: "24 minuty później",
-      mentor: "JWFOREX",
-      answer: "Prawie. Weź ten niżej, ten wyżej jest już zmitygowany. Poza tym dobra analiza.",
+      question:
+        "Pytanie o poprawność strefy supply, czy na tej świecy jest okej i ma sens, jeśli cena nie zrobi BoS, tylko wróci do tego miejsca?",
+      asker: "A",
+      chart: "/landing/pytanie-wykres.webp",
+      delay: "4 minuty później",
+      mentor: "JW FOREX",
+      answer:
+        "strefa supply to nie musi byc przeciwna swieczka, w tym wypadku ta czerwona swieca przed imb jest twoja strefa supply.",
+      caption: "Prawdziwa rozmowa z naszego Discorda",
     },
   },
   analyses: {
@@ -307,6 +312,6 @@ export const system = {
     description:
       "Żadnych analiz ani narzędzi z innych grup. Wszyscy mówią tym samym językiem i pracują na tym samym systemie.",
     center: "Jeden system",
-    nodes: ["Twoje analizy", "Pytania", "Take profity", "Błędy"],
+    nodes: ["Analizy członków", "Pytania do JW", "Take profity", "Popełnione błędy"],
   },
 };
