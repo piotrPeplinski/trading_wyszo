@@ -208,6 +208,11 @@ export const faqs = [
       "Nie. Każdy plan to płatność jednorazowa i nic nie pobiera się automatycznie. Jeśli zaczniesz od krótszego planu i będziesz chciał zostać na zawsze, dopłacasz tylko różnicę do dostępu lifetime.",
   },
   {
+    question: "Czemu nie ma miesięcznego planu?",
+    answer:
+      "Bo miesiąc to za krótko, żeby wyciągnąć z grupy realną wartość. Trzeba przerobić materiał, przećwiczyć go na wykresie, popełnić swoje błędy i omówić je ze mną. Po czterech tygodniach większość osób dopiero się rozkręca, dlatego najkrótszy plan to 3 miesiące.",
+  },
+  {
     question: "Na jakich rynkach działa strategia?",
     answer:
       "Zasady SMC, których uczę, mają zastosowanie na forex, kryptowalutach, surowcach oraz indeksach — mechanika rynku jest wspólna, zmienia się tylko instrument.",
