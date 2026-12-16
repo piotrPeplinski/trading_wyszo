@@ -126,39 +126,37 @@ export const planBenefits = [
 
 export const pricingPlans = [
   {
-    name: "Miesiąc",
-    price: 499,
-    period: "za 30 dni",
-    pill: "Płatność jednorazowa",
-    description: "Przetestuj grupę. Jeśli zostaniesz na stałe, dopłacisz tylko różnicę.",
-    highlight: false,
-    includedCount: 4,
-    journal: "Dziennik Tradera - dostęp na 30 dni",
-    cta: "Dołącz teraz",
-    url: "https://jwforex.pl/product/dostep-miesiac-do-grupy-jw-trading/",
-  },
-  {
     name: "3 miesiące",
     price: 999,
     period: "za 3 miesiące",
     pill: "Płatność jednorazowa · ok. 333 PLN za miesiąc",
-    description:
-      "Najczęściej wybierany wariant - przedłuż na stałe w dowolnym momencie.",
-    highlight: true,
-    badge: "Popularne",
+    description: "Tyle potrzeba minimum, żeby przerobić cały system.",
+    highlight: false,
     includedCount: 4,
     journal: "Dziennik Tradera - dostęp na 90 dni",
     cta: "Dołącz teraz",
     url: "https://jwforex.pl/product/dostep-3-miesiace-do-grupy-jw-trading/",
   },
   {
-    name: "Lifetime",
+    name: "6 miesięcy",
+    price: 1499,
+    period: "za 6 miesięcy",
+    pill: "Płatność jednorazowa · ok. 250 PLN za miesiąc",
+    description: "Masz czas, żeby przerobić system i wdrożyć go bez pośpiechu.",
+    highlight: false,
+    includedCount: 4,
+    journal: "Dziennik Tradera - dostęp na 180 dni",
+    cta: "Dołącz teraz",
+    url: "https://jwforex.pl/product/dostep-6-miesiecy-do-grupy-jw-trading/",
+  },
+  {
+    name: "Lifetime + 1:1",
     price: 1999,
     period: "jednorazowo",
     pill: "Płacisz raz, masz na zawsze",
-    description: "Dostęp bezterminowy, płacisz raz.",
-    highlight: false,
-    badge: "Najlepsza wartość",
+    description: "Dostęp bezterminowy i konsultacja 1:1. Tylko 500 PLN więcej niż pół roku.",
+    highlight: true,
+    badge: "Polecany",
     includedCount: 5,
     journal: "Dziennik Tradera - dostęp na stałe",
     cta: "Dołącz teraz",
@@ -167,7 +165,7 @@ export const pricingPlans = [
 ];
 
 export const pricingNote =
-  "Ważne! Dołączając na miesiąc lub 3 miesiące nie musisz martwić się o wyrzucenie pieniędzy w błoto. Przedłużenie dostępu na stałe będzie Cię kosztować jedynie różnicę cen względem planu, który wybierzesz, a nie całą kwotę dostępu.";
+  "Ważne! Dołączając na 3 lub 6 miesięcy nie musisz martwić się o wyrzucenie pieniędzy w błoto. Przedłużenie dostępu na stałe będzie Cię kosztować jedynie różnicę cen względem planu, który wybierzesz, a nie całą kwotę dostępu.";
 
 export const installmentsNote =
   "Ceny są zwolnione z VAT. Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
