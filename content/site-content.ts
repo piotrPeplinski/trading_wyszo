@@ -1,9 +1,9 @@
 export const site = {
   brand: "JWFOREX",
-  tagline: "PREMIUM MENTORING GROUP",
+  tagline: "Premium Mentoring Group",
   community: "360+ traderów w społeczności",
   nav: [
-    { label: "Strona Główna", href: "#top" },
+    { label: "Strona główna", href: "#top" },
     { label: "Kurs 4.0", href: "#kurs" },
     { label: "Środek", href: "#srodek" },
     { label: "Cennik", href: "#cennik" },
@@ -22,7 +22,7 @@ export const hero = {
   headline: ["Przestań zgadywać.", "Zacznij handlować", "systemowo."],
   shimmerWord: "systemowo.",
   subheadline:
-    "Naucz się Zaawansowanych Konceptów SMART MONEY, poznaj moją strategię, zadawaj mi pytania bez ograniczeń i bądź częścią spójnej, aktywnej społeczności.",
+    "Naucz się zaawansowanych konceptów Smart Money, poznaj moją strategię, zadawaj mi pytania bez ograniczeń i bądź częścią spójnej, aktywnej społeczności.",
   ctaPrimary: "Dołącz do JWFOREX",
   ctaSecondary: "Zobacz jak to działa",
   stats: [
@@ -61,7 +61,7 @@ export const comparisonRows = [
   },
   {
     without: "Rozrzucone materiały bez spójnej ścieżki nauki",
-    with: "PROGRAM ‘MISTRZOSTWO SMC’ - 240 stron czystej wiedzy, krok po kroku",
+    with: "Program ‘Mistrzostwo SMC’ - 240 stron czystej wiedzy, krok po kroku",
   },
   {
     without: "Ukryte opłaty, płatne wartości premium i ciągłe zmiany cen",
@@ -101,20 +101,20 @@ export const courseModules = [
     icon: "BookOpen",
     title: "Program ‘Mistrzostwo SMC’",
     description:
-      "240 stron czystej wiedzy. Mental tradera, Zaawansowane Koncepty SMC, Gotowe Modele wejścia, typowe błędy i wiele więcej",
+      "240 stron czystej wiedzy. Mental tradera, zaawansowane koncepty SMC, gotowe modele wejścia, typowe błędy i wiele więcej",
   },
 ];
 
 export const memberAreas = [
   {
     icon: "LineChart",
-    title: "Moja Sekcja",
+    title: "Moja sekcja",
     description:
-      "Analizy Rynku na żywo, omówienia moich pozycji (zyskownych i stratnych), masa case studies i lekcji, których stale przybywa.",
+      "Analizy rynku na żywo, omówienia moich pozycji (zyskownych i stratnych), masa case studies i lekcji, których stale przybywa.",
   },
   {
     icon: "Users",
-    title: "Sekcja Członka",
+    title: "Sekcja członka",
     description:
       "Wstawiaj własne analizy, zadawaj nielimitowane pytania, dyskutuj z innymi członkami grupy, pochwal się take profitem i zanotuj popełniony błąd!",
   },
@@ -135,7 +135,7 @@ export const memberAreas = [
 // Wspólna lista benefitów — każdy plan zaznacza, które ma aktywne (reszta pokazana przekreślona).
 // Dziennik Tradera jest w każdym planie — etykieta per plan (pole `journal`).
 export const planBenefits = [
-  "Program ‘MISTRZOSTWO SMC’",
+  "Program ‘Mistrzostwo SMC’",
   "Mentoring",
   "Codzienne analizy na żywo",
   "Dostęp do aktywnej grupy",
@@ -152,12 +152,12 @@ export const pricingPlans = [
     description: "Przetestuj grupę nie tracąc początkowej wpłaty.",
     highlight: false,
     includedCount: 5,
-    journal: "Dziennik Tradera - Dostęp na 30 dni",
+    journal: "Dziennik Tradera - dostęp na 30 dni",
     cta: "Dołącz teraz",
     url: "https://jwforex.pl/product/dostep-miesiac-do-grupy-jw-trading/",
   },
   {
-    name: "3 Miesiące",
+    name: "3 miesiące",
     price: 999,
     period: "/ 3 mies.",
     pill: "ok. 333 PLN za miesiąc",
@@ -166,7 +166,7 @@ export const pricingPlans = [
     highlight: true,
     badge: "Popularne",
     includedCount: 5,
-    journal: "Dziennik Tradera - Dostęp na 90 dni",
+    journal: "Dziennik Tradera - dostęp na 90 dni",
     cta: "Dołącz teraz",
     url: "https://jwforex.pl/product/dostep-3-miesiace-do-grupy-jw-trading/",
   },
@@ -179,7 +179,7 @@ export const pricingPlans = [
     highlight: false,
     badge: "Najlepsza wartość",
     includedCount: 6,
-    journal: "Dziennik Tradera - Dostęp na stałe",
+    journal: "Dziennik Tradera - dostęp na stałe",
     cta: "Dołącz teraz",
     url: "https://jwforex.pl/product/dostep-lifetime-do-grupy-jw-trading/",
   },
@@ -294,7 +294,7 @@ export const faqs = [
   {
     question: "Ile czasu zajmie mi codzienny trading?",
     answer:
-      "Wszystko zależy od wybranej ścieżki. Pasywny Swing Trading realnie zajmuje 10-15 minut pracy na wykresie dziennie. Jest to ekstremalnie efektywny czasowo system. Aktywny Day Trading to realnie około 1.5h pracy na wykresie dziennie.",
+      "Wszystko zależy od wybranej ścieżki. Pasywny swing trading realnie zajmuje 10-15 minut pracy na wykresie dziennie. Jest to ekstremalnie efektywny czasowo system. Aktywny day trading to realnie około 1.5h pracy na wykresie dziennie.",
   },
 ];
 
