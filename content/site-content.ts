@@ -5,6 +5,7 @@ export const site = {
   nav: [
     { label: "Strona główna", href: "#top" },
     { label: "Jak to działa?", href: "#kurs" },
+    { label: "Opinie", href: "#opinie" },
     { label: "Cennik", href: "#cennik" },
     { label: "FAQ", href: "#faq" },
     { label: "Dziennik Tradera", href: "/journal" },

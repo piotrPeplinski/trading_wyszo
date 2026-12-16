@@ -5,7 +5,7 @@ import { TestimonialTab } from "@/components/sections/TestimonialTab";
 import { TestimonialSlide } from "@/components/sections/TestimonialSlide";
 
 export const Testimonials = () => (
-  <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
+  <section id="opinie" className="relative scroll-mt-20 overflow-hidden py-[2.1875rem] sm:py-24">
     <SectionAurora variant="right" />
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <SectionHeading
