@@ -18,10 +18,10 @@ export const site = {
 
 export const hero = {
   badge: "Kurs 4.0 już dostępny",
-  headline: ["Przestań zgadywać.", "Zacznij handlować", "systemowo."],
-  shimmerWord: "systemowo.",
+  headline: ["Wreszcie masz mentora,", "który Ci odpisuje."],
+  shimmerWord: "który Ci odpisuje.",
   subheadline:
-    "Uczę Cię całego mojego systemu od A do Z, codziennie pokazuję, jak sam go używam, i odpowiadam na Twoje pytania, zwykle w 20–30 minut.",
+    "W większości grup płacisz i zostajesz sam. Ja uczę Cię mojego systemu od A do Z i odpowiadam na Twoje pytania, praktycznie zawsze w 20–30 minut.",
   ctaPrimary: "Dołącz do JW Trading",
   ctaSecondary: "Zobacz, jak to działa",
   highlights: [
@@ -211,7 +211,7 @@ export const faqs = [
   {
     question: "Jak szybko dostanę odpowiedź od mentora?",
     answer:
-      "Odpowiadam codziennie od 9 do 17, praktycznie zawsze w ciągu 20–30 minut. Rzadko trwa to dłużej. Pytania zadajesz bez limitu.",
+      "Praktycznie zawsze odpowiadam w ciągu 20–30 minut. Rzadko trwa to dłużej. Pytania zadajesz bez limitu.",
   },
   {
     question: "Czy mogę zapłacić w ratach?",
@@ -260,7 +260,7 @@ export const noSignals = {
 
 export const system = {
   eyebrow: "Jak to działa",
-  title: "Uczysz się, pytasz, patrzysz, wdrażasz.",
+  title: "Pytasz, uczysz się, patrzysz, wdrażasz.",
   accent: "wdrażasz.",
   description: "Pięć rzeczy, na których stoi ta grupa.",
   course: {
@@ -281,9 +281,6 @@ export const system = {
       "Pytasz, o co chcesz i ile chcesz. W większości grup na odpowiedź się czeka, u mnie praktycznie zawsze masz ją w pół godziny.",
     time: "20–30",
     unit: "minut do odpowiedzi",
-    from: "9:00",
-    to: "17:00",
-    label: "codziennie",
   },
   analyses: {
     title: "Moje analizy, codziennie",

@@ -17,19 +17,19 @@ export const System = () => (
         description={system.description}
       />
       <div className="mt-10 grid gap-5 sm:mt-14 lg:grid-cols-6">
+        <BentoCard {...system.response} className="border-green/50 shadow-[0_0_60px_-24px] shadow-green/60 lg:col-span-6">
+          <ResponseVisual />
+        </BentoCard>
         <BentoCard {...system.course} className="lg:col-span-3">
           <CourseVisual />
         </BentoCard>
-        <BentoCard {...system.response} className="lg:col-span-3">
-          <ResponseVisual />
-        </BentoCard>
-        <BentoCard {...system.analyses} className="lg:col-span-2">
+        <BentoCard {...system.analyses} className="lg:col-span-3">
           <AnalysesVisual />
         </BentoCard>
-        <BentoCard {...system.caseStudies} className="lg:col-span-2">
+        <BentoCard {...system.caseStudies} className="lg:col-span-3">
           <CaseStudiesVisual />
         </BentoCard>
-        <BentoCard {...system.community} className="lg:col-span-2">
+        <BentoCard {...system.community} className="lg:col-span-3">
           <CommunityVisual />
         </BentoCard>
       </div>

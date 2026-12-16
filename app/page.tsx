@@ -18,8 +18,8 @@ export default function Home() {
       <main className="landing flex-1">
         <Hero />
         <StatsStrip />
-        <NoSignals />
         <System />
+        <NoSignals />
         <Proof />
         <Testimonials />
         <Pricing />
