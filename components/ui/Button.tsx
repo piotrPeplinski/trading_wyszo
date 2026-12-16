@@ -11,7 +11,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
-    "bg-green text-[#06110b] hover:bg-green/90 shadow-[0_0_0_1px_rgba(34,214,126,0.3)]",
+    "bg-green text-[#06110b] hover:bg-green/90 shadow-[0_0_30px_-6px_rgba(186,255,114,0.32)]",
   secondary:
     "bg-surface-2 text-ink border border-border hover:border-green/50 hover:text-green-ink",
   ghost: "bg-transparent text-ink hover:bg-surface-2",
@@ -28,7 +28,7 @@ export function buttonClasses(
   className?: string
 ) {
   return cn(
-    "btn-shine inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed",
+    "btn-shine inline-flex items-center justify-center gap-2 rounded-full font-mono font-semibold uppercase tracking-wider transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed",
     variantClasses[variant],
     sizeClasses[size],
     className

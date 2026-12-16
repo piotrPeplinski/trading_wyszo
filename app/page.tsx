@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main className="landing flex-1">
         <Hero />
         <Proof />
         <Features />

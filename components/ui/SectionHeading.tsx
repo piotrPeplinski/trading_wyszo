@@ -31,7 +31,7 @@ export function SectionHeading({
       )}
     >
       {eyebrow && (
-        <span className="mb-3 inline-block text-xs font-semibold uppercase tracking-[0.2em] text-green-ink">
+        <span className="eyebrow mb-3 inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-green-ink">
           {eyebrow}
         </span>
       )}

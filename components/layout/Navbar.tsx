@@ -30,10 +30,10 @@ export function Navbar() {
     >
       <div
         className={cn(
-          "mx-auto flex max-w-6xl items-center justify-between rounded-2xl border px-4 transition-all duration-300 sm:px-6",
+          "mx-auto flex max-w-7xl items-center justify-between rounded-2xl border px-4 transition-all duration-300 sm:px-6",
           scrolled
-            ? "border-[#232a3b] bg-[#0f121b]/80 py-2 shadow-lg shadow-black/20 backdrop-blur-md"
-            : "border-transparent bg-[#0f121b]/80 py-3 backdrop-blur-md"
+            ? "border-[#2f3431] bg-[#0a0a0a]/80 py-2 shadow-lg shadow-black/20 backdrop-blur-md"
+            : "border-transparent bg-[#0a0a0a]/80 py-3 backdrop-blur-md"
         )}
       >
         <a href="#top" className="flex items-center">
@@ -47,13 +47,13 @@ export function Navbar() {
           />
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex">
+        <nav className="hidden items-center gap-1.5 xl:flex">
           {site.nav.map((item) =>
             item.href.startsWith("/") ? (
               <Link
                 key={item.href}
                 href={item.href}
-                className="flex items-center gap-1.5 text-sm font-medium text-green transition-colors hover:text-[#f4f6fb]"
+                className="flex items-center gap-1.5 rounded-full border border-green/30 px-3 py-1.5 font-mono text-[11px] font-medium uppercase tracking-wider text-green transition-colors hover:border-green"
               >
                 <BookOpen size={15} />
                 {item.label}
@@ -62,7 +62,7 @@ export function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
-                className="text-sm font-medium text-[#92a0b8] transition-colors hover:text-[#f4f6fb]"
+                className="rounded-full border border-[#2f3431] px-3 py-1.5 font-mono text-[11px] font-medium uppercase tracking-wider text-[#a7ada6] transition-colors hover:border-green hover:text-green"
               >
                 {item.label}
               </a>
@@ -70,17 +70,17 @@ export function Navbar() {
           )}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
-          <ThemeToggle className="border-[#232a3b] text-[#92a0b8] hover:text-[#f4f6fb]" />
+        <div className="hidden items-center gap-3 xl:flex">
+          <ThemeToggle className="border-[#2f3431] text-[#a7ada6] hover:text-[#f1f3ef]" />
           <Button size="md" onClick={() => scrollToId("cennik")}>
             Dołącz teraz
           </Button>
         </div>
 
-        <div className="flex items-center gap-2 md:hidden">
-          <ThemeToggle className="border-[#232a3b] text-[#92a0b8] hover:text-[#f4f6fb]" />
+        <div className="flex items-center gap-2 xl:hidden">
+          <ThemeToggle className="border-[#2f3431] text-[#a7ada6] hover:text-[#f1f3ef]" />
           <button
-            className="rounded-lg p-2 text-[#f4f6fb]"
+            className="rounded-lg p-2 text-[#f1f3ef]"
             onClick={() => setMobileOpen((v) => !v)}
             aria-label="Menu"
           >
@@ -96,7 +96,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="mx-4 mt-2 overflow-hidden rounded-2xl border border-[#232a3b] bg-[#0f121b]/95 backdrop-blur-md md:hidden"
+            className="mx-4 mt-2 overflow-hidden rounded-2xl border border-[#2f3431] bg-[#0a0a0a]/95 backdrop-blur-md xl:hidden"
           >
             <div className="flex flex-col gap-1 p-4">
               {site.nav.map((item) =>
@@ -105,7 +105,7 @@ export function Navbar() {
                     key={item.href}
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
-                    className="flex items-center gap-1.5 rounded-lg px-3 py-2.5 text-sm font-medium text-green transition-colors hover:bg-[#191e2b] hover:text-[#f4f6fb]"
+                    className="flex items-center gap-1.5 rounded-lg px-3 py-2.5 text-sm font-medium text-green transition-colors hover:bg-[#191c1a] hover:text-[#f1f3ef]"
                   >
                     <BookOpen size={15} />
                     {item.label}
@@ -115,7 +115,7 @@ export function Navbar() {
                     key={item.href}
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
-                    className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#92a0b8] transition-colors hover:bg-[#191e2b] hover:text-[#f4f6fb]"
+                    className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#a7ada6] transition-colors hover:bg-[#191c1a] hover:text-[#f1f3ef]"
                   >
                     {item.label}
                   </a>
