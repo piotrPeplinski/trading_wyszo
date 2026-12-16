@@ -6,7 +6,7 @@ import { InstagramIcon, LinkedinIcon } from "@/components/ui/SocialIcons";
 export function Footer() {
   return (
     <footer className="border-t border-border bg-bg-soft">
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14">
         <div className="flex flex-col gap-8 sm:flex-row sm:justify-between sm:gap-10">
           <div className="max-w-sm">
             <a href="/#top" className="flex items-center">

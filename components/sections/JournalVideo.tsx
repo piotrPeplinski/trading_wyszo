@@ -10,7 +10,7 @@ import { VideoPlayer } from "@/components/reusable/VideoPlayer";
 export const JournalVideo = () => (
   <section id="film" className="relative overflow-hidden py-[2.1875rem] sm:py-24">
     <SectionAurora variant="left" />
-    <div className="mx-auto max-w-6xl px-4 sm:px-6">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <SectionHeading title={journalVideo.title} />
     </div>
 

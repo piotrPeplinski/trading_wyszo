@@ -35,7 +35,7 @@ export function Testimonials() {
   return (
     <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
       <SectionAurora variant="right" />
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Opinie"
           title="Co mówią członkowie społeczności."

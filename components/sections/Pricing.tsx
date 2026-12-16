@@ -92,7 +92,7 @@ export function Pricing() {
   return (
     <section id="cennik" className="relative overflow-hidden py-[2.1875rem] sm:py-24">
       <SectionAurora variant="right" />
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Cennik"
           title="Jeden system, przejrzysta cena."
@@ -101,12 +101,12 @@ export function Pricing() {
         />
       </div>
 
-      <div className="mx-auto mt-8 grid max-w-6xl gap-6 px-4 sm:mt-14 sm:px-6 lg:grid-cols-3">
+      <div className="mx-auto mt-8 grid max-w-7xl gap-6 px-4 sm:mt-14 sm:px-6 lg:grid-cols-3">
         {pricingPlans.map((plan, i) => (
           <PricingCard key={plan.name} plan={plan} index={i} />
         ))}
       </div>
-      <p className="mx-auto mt-6 max-w-6xl px-4 text-center text-sm text-muted sm:px-6">
+      <p className="mx-auto mt-6 max-w-7xl px-4 text-center text-sm text-muted sm:px-6">
         {installmentsNote}
       </p>
     </section>

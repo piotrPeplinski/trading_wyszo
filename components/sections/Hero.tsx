@@ -53,7 +53,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,transparent_0%,var(--color-bg)_75%)]" />
       </div>
 
-      <div className="mx-auto flex w-full max-w-6xl flex-col items-center px-4 text-center sm:px-6">
+      <div className="mx-auto flex w-full max-w-7xl flex-col items-center px-4 text-center sm:px-6">
 
         <motion.div
           initial={{ opacity: 0, y: 16 }}
