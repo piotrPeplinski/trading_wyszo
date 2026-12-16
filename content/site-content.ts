@@ -292,6 +292,11 @@ export const system = {
     title: "Jedna, spójna społeczność",
     description:
       "Żadnych analiz ani narzędzi z innych grup. Wszyscy mówią tym samym językiem i pracują na tym samym systemie.",
-    nodes: ["Pytania do JW", "Wykresy JW", "Analizy członków", "Case studies", "Take profity", "Popełnione błędy"],
+    image: {
+      src: "/landing/kanaly.webp",
+      alt: "Kanały na Discordzie JW Trading",
+      width: 347,
+      height: 804,
+    },
   },
 };

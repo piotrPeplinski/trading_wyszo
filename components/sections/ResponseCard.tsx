@@ -29,7 +29,7 @@ export const ResponseCard = () => {
         rel="noopener noreferrer"
         className="block overflow-hidden rounded-xl border border-border bg-black lg:col-span-3"
       >
-        <Image {...image} alt={image.alt} className="h-auto w-full" />
+        <Image {...image} unoptimized alt={image.alt} className="h-auto w-full" />
       </a>
     </article>
   );
