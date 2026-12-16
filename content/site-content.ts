@@ -21,7 +21,7 @@ export const hero = {
   headline: ["Przestań zgadywać.", "Zacznij handlować", "systemowo."],
   shimmerWord: "systemowo.",
   subheadline:
-    "Naucz się zaawansowanych konceptów Smart Money, poznaj moją strategię, zadawaj mi pytania bez ograniczeń i bądź częścią spójnej, aktywnej społeczności.",
+    "Uczę Cię całego mojego systemu od A do Z, codziennie pokazuję, jak sam go używam, i odpowiadam na Twoje pytania, zwykle w 20–30 minut.",
   ctaPrimary: "Dołącz do JW Trading",
   ctaSecondary: "Zobacz, jak to działa",
   highlights: [
@@ -43,28 +43,6 @@ export const hero = {
   ],
 };
 
-export const comparisonRows = [
-  {
-    without: "Dostajesz sygnały i jesteś uzależniony od innego tradera",
-    with: "Uczysz się całego procesu i tradujesz samodzielnie",
-  },
-  {
-    without: "Masz porozrzucaną wiedzę, która nie składa się w strategię",
-    with: "Przechodzisz jeden system od A do Z, od podstaw po modele wejścia",
-  },
-  {
-    without: "Na odpowiedź czekasz dniami albo nie dostajesz jej wcale",
-    with: "Odpowiadam codziennie od 9 do 17, praktycznie zawsze w 20–30 minut",
-  },
-  {
-    without: "Na kanałach jest miks analiz i narzędzi z różnych grup",
-    with: "Spójna społeczność, w której wszyscy pracują na tym samym systemie",
-  },
-  {
-    without: "Subskrypcja, którą opłacasz bez końca",
-    with: "Płatność jednorazowa, a do dostępu lifetime dopłacasz tylko różnicę",
-  },
-];
 
 export const journalVideo = {
   title: "Zobacz, jak działa Dziennik Tradera.",
@@ -77,42 +55,6 @@ export const journalVideo = {
   },
 };
 
-export const learningPath = {
-  eyebrow: "Jak to działa",
-  title: "Od zera do tradowania moim systemem.",
-  accent: "moim systemem.",
-  description:
-    "To nie jest zbiór luźnych materiałów. Każdy element grupy prowadzi do jednego celu: żebyś umiał samodzielnie używać mojego systemu.",
-  steps: [
-    {
-      icon: "BookOpen",
-      title: "Uczysz się systemu",
-      description:
-        "Kurs 4.0 i e-book ‘Mistrzostwo SMC’ (240 stron). Od struktury rynku po gotowe modele wejścia, od A do Z.",
-    },
-    {
-      icon: "MessagesSquare",
-      title: "Pracujesz ze mną",
-      description:
-        "Pytasz, kiedy chcesz i ile chcesz. Odpowiadam codziennie od 9 do 17, praktycznie zawsze w 20–30 minut.",
-    },
-    {
-      icon: "LineChart",
-      title: "Patrzysz, jak ja to robię",
-      description:
-        "Każdego dnia wrzucam swoje analizy, a do tego case studies z moich pozycji, zyskownych i stratnych.",
-    },
-    {
-      icon: "Users",
-      title: "Wdrażasz to w grupie",
-      description:
-        "Wstawiasz własne analizy w spójnej społeczności. Bez materiałów i narzędzi z innych grup, wszyscy pracują na tym samym systemie.",
-    },
-  ],
-  outcomeTitle: "Nie dostajesz sygnałów. Dostajesz umiejętność.",
-  outcome:
-    "Uczę całego procesu, żebyś sam znajdował i prowadził swoje pozycje. Nie uzależniasz się od innego tradera, a to, czego się nauczysz, zostaje z Tobą na lata.",
-};
 
 // Wspólna lista benefitów — każdy plan zaznacza, które ma aktywne (reszta pokazana przekreślona).
 // Dziennik Tradera jest w każdym planie — etykieta per plan (pole `journal`).
@@ -165,7 +107,7 @@ export const pricingPlans = [
 ];
 
 export const pricingNote =
-  "Ważne! Dołączając na 3 lub 6 miesięcy nie musisz martwić się o wyrzucenie pieniędzy w błoto. Przedłużenie dostępu na stałe będzie Cię kosztować jedynie różnicę cen względem planu, który wybierzesz, a nie całą kwotę dostępu.";
+  "Każdy plan opłacasz jednorazowo, nic nie odnawia się samo. Zaczynasz od 3 albo 6 miesięcy i chcesz zostać na zawsze? Dopłacasz tylko różnicę do Lifetime.";
 
 export const installmentsNote =
   "Ceny są zwolnione z VAT. Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
@@ -285,5 +227,82 @@ export const faqs = [
 export const riskDisclaimer =
   "Trading instrumentami finansowymi wiąże się z istotnym ryzykiem utraty kapitału i nie jest odpowiedni dla każdego. Treści na tej stronie mają charakter edukacyjny i nie stanowią porady inwestycyjnej.";
 
-export const companyInfo =
-  "Nowa Mentalność sp. z o.o., ul. Letnia 28/2, 62-090 Kiekrz. KRS 0001038074, NIP 7812051468, REGON 525389477.";
+
+export const noSignals = {
+  eyebrow: "Bez sygnałów",
+  title: "Nie daję sygnałów. Uczę Cię je znajdować.",
+  accent: "Uczę Cię je znajdować.",
+  description:
+    "Sygnał starcza na jedną pozycję. Umiejętność zostaje z Tobą na lata, niezależnie od tego, w jakiej jesteś grupie i czy ja coś dziś wrzucę.",
+  columns: [
+    {
+      title: "Grupa z sygnałami",
+      positive: false,
+      steps: [
+        "Czekasz, aż ktoś coś wrzuci",
+        "Kopiujesz wejście, którego nie rozumiesz",
+        "Po stracie nie wiesz, co poszło źle",
+        "Bez tego tradera jesteś w punkcie wyjścia",
+      ],
+    },
+    {
+      title: "JW Trading",
+      positive: true,
+      steps: [
+        "Sam czytasz rynek i znajdujesz setup",
+        "Wiesz, dlaczego wchodzisz i gdzie się mylisz",
+        "Po stracie umiesz znaleźć błąd",
+        "Tradujesz samodzielnie, także beze mnie",
+      ],
+    },
+  ],
+};
+
+export const system = {
+  eyebrow: "Jak to działa",
+  title: "Uczysz się, pytasz, patrzysz, wdrażasz.",
+  accent: "wdrażasz.",
+  description: "Pięć rzeczy, na których stoi ta grupa.",
+  course: {
+    title: "Cały system od A do Z",
+    description:
+      "Kurs 4.0 i e-book ‘Mistrzostwo SMC’ (240 stron). Te same zasady do scalpingu i do swingu, na forexie, krypto, surowcach i indeksach.",
+    steps: [
+      "Struktura rynku",
+      "Koncepty SMC",
+      "Modele wejścia",
+      "Typowe błędy",
+      "Mental tradera",
+    ],
+  },
+  response: {
+    title: "Pracujesz ze mną",
+    description:
+      "Pytasz, o co chcesz i ile chcesz. W większości grup na odpowiedź się czeka, u mnie praktycznie zawsze masz ją w pół godziny.",
+    time: "20–30",
+    unit: "minut do odpowiedzi",
+    from: "9:00",
+    to: "17:00",
+    label: "codziennie",
+  },
+  analyses: {
+    title: "Moje analizy, codziennie",
+    description: "Każdego dnia widzisz, jak czytam rynek i stosuję to, czego Cię uczę.",
+    days: ["Pn", "Wt", "Śr", "Cz", "Pt", "So", "Nd"],
+  },
+  caseStudies: {
+    title: "Case studies z moich pozycji",
+    description: "Rozkładam własne trade’y na części. Te stratne też.",
+    items: [
+      { label: "Zyskowna", note: "dlaczego zadziałała", win: true },
+      { label: "Stratna", note: "gdzie był błąd", win: false },
+    ],
+  },
+  community: {
+    title: "Jedna, spójna społeczność",
+    description:
+      "Żadnych analiz ani narzędzi z innych grup. Wszyscy mówią tym samym językiem i pracują na tym samym systemie.",
+    center: "Jeden system",
+    nodes: ["Twoje analizy", "Pytania", "Take profity", "Błędy"],
+  },
+};

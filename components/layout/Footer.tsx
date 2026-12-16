@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Mail } from "lucide-react";
-import { site, riskDisclaimer, companyInfo } from "@/content/site-content";
+import { site, riskDisclaimer } from "@/content/site-content";
 import { InstagramIcon, LinkedinIcon } from "@/components/ui/SocialIcons";
 
 export function Footer() {
@@ -86,7 +86,6 @@ export function Footer() {
 
         <div className="mt-8 border-t border-border pt-6 sm:mt-10">
           <p className="text-xs leading-relaxed text-muted-2">{riskDisclaimer}</p>
-          <p className="mt-3 text-xs leading-relaxed text-muted-2">{companyInfo}</p>
           <div className="mt-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-xs text-muted-2">
               © {new Date().getFullYear()} {site.brand}. Wszelkie prawa zastrzeżone.

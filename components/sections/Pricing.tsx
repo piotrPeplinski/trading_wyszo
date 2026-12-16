@@ -95,8 +95,8 @@ export function Pricing() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Cennik"
-          title="Jeden system, przejrzysta cena."
-          accent="przejrzysta cena."
+          title="Płacisz raz. To nie subskrypcja."
+          accent="To nie subskrypcja."
           description={pricingNote}
         />
       </div>

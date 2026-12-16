@@ -1,8 +1,8 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
-import { Features } from "@/components/sections/Features";
-import { LearningPath } from "@/components/sections/LearningPath";
+import { NoSignals } from "@/components/sections/NoSignals";
+import { System } from "@/components/sections/System";
 import { CursorGlow } from "@/components/ui/CursorGlow";
 import { StatsStrip } from "@/components/sections/StatsStrip";
 import { Proof } from "@/components/sections/Proof";
@@ -18,9 +18,9 @@ export default function Home() {
       <main className="landing flex-1">
         <Hero />
         <StatsStrip />
-        <LearningPath />
+        <NoSignals />
+        <System />
         <Proof />
-        <Features />
         <Testimonials />
         <Pricing />
         <FAQ />
