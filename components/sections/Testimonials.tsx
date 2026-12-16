@@ -1,7 +1,8 @@
 import { testimonials, testimonialsDisclaimer } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionAurora } from "@/components/ui/SectionAurora";
-import { TestimonialShot } from "@/components/sections/TestimonialShot";
+import { TestimonialTab } from "@/components/sections/TestimonialTab";
+import { TestimonialSlide } from "@/components/sections/TestimonialSlide";
 
 export const Testimonials = () => (
   <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
@@ -14,10 +15,18 @@ export const Testimonials = () => (
         description={testimonialsDisclaimer}
       />
     </div>
-    <div className="mx-auto mt-8 flex max-w-5xl flex-col gap-4 px-4 sm:mt-14 sm:px-6">
-      {testimonials.map((image) => (
-        <TestimonialShot key={image.src} image={image} />
-      ))}
+    <div className="opinions mx-auto mt-8 grid max-w-7xl gap-4 px-4 sm:mt-14 sm:px-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:items-start">
+      <fieldset className="flex min-w-0 gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0">
+        <legend className="sr-only">Wybierz opinię</legend>
+        {testimonials.map((item, i) => (
+          <TestimonialTab key={item.src} item={item} defaultChecked={i === 0} />
+        ))}
+      </fieldset>
+      <div className="min-w-0 rounded-2xl border border-green/30 bg-surface p-3 shadow-[0_0_70px_-30px] shadow-green/70 sm:p-5">
+        {testimonials.map((item) => (
+          <TestimonialSlide key={item.src} item={item} />
+        ))}
+      </div>
     </div>
   </section>
 );

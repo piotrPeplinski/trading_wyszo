@@ -141,12 +141,60 @@ export const proofDisclaimer =
   "Certyfikaty i wypłaty pochodzą od członków społeczności i mają charakter poglądowy. Trading wiąże się z ryzykiem utraty kapitału — wyniki nie są gwarantowane.";
 
 export const testimonials = [
-  { src: "/landing/opinia-kamil.webp", alt: "Opinia Kamila", width: 1190, height: 529 },
-  { src: "/landing/opinia-magdalena.webp", alt: "Opinia Magdaleny", width: 1173, height: 206 },
-  { src: "/landing/opinia-aga.webp", alt: "Opinia Agi", width: 1177, height: 356 },
-  { src: "/landing/opinia-damian.webp", alt: "Opinia Damiana", width: 1198, height: 187 },
-  { src: "/landing/opinia-agat.webp", alt: "Opinia agat", width: 1206, height: 197 },
-  { src: "/landing/opinia-sliwka.webp", alt: "Opinia sliwka_TP", width: 1188, height: 173 },
+  {
+    name: "Kamil D.",
+    date: "czerwiec 2026",
+    avatar: "/landing/avatar-kamil.webp",
+    src: "/landing/opinia-kamil.webp",
+    alt: "Opinia: Kamil D.",
+    width: 1190,
+    height: 529,
+  },
+  {
+    name: "Magdalena C.",
+    date: "maj 2026",
+    avatar: "/landing/avatar-magdalena.webp",
+    src: "/landing/opinia-magdalena.webp",
+    alt: "Opinia: Magdalena C.",
+    width: 1173,
+    height: 206,
+  },
+  {
+    name: "Aga",
+    date: "czerwiec 2025",
+    avatar: "/landing/avatar-aga.webp",
+    src: "/landing/opinia-aga.webp",
+    alt: "Opinia: Aga",
+    width: 1177,
+    height: 356,
+  },
+  {
+    name: "Damian",
+    date: "październik 2025",
+    avatar: "/landing/avatar-damian.webp",
+    src: "/landing/opinia-damian.webp",
+    alt: "Opinia: Damian",
+    width: 1198,
+    height: 187,
+  },
+  {
+    name: "agat",
+    date: "marzec 2025",
+    avatar: "/landing/avatar-agat.webp",
+    src: "/landing/opinia-agat.webp",
+    alt: "Opinia: agat",
+    width: 1206,
+    height: 197,
+  },
+  {
+    name: "sliwka_TP",
+    date: "marzec 2025",
+    avatar: "/landing/avatar-sliwka.webp",
+    src: "/landing/opinia-sliwka.webp",
+    alt: "Opinia: sliwka_TP",
+    width: 1188,
+    height: 173,
+  },
 ];
 
 export const testimonialsDisclaimer =
