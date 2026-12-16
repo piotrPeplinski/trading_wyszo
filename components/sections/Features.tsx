@@ -13,7 +13,7 @@ export function Features() {
       <SectionAurora variant="right" />
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <SectionHeading
-          eyebrow="Co nas wyróżnia"
+          eyebrow="Co mnie wyróżnia"
           title="Nie kolejny kanał z sygnałami."
           accent="kanał z sygnałami."
           description="Pięć rzeczy, które realnie odróżniają JWFOREX od typowych społeczności tradingowych."

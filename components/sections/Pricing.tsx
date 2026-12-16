@@ -6,6 +6,7 @@ import {
   pricingPlans,
   planBenefits,
   installmentsNote,
+  pricingNote,
 } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionAurora } from "@/components/ui/SectionAurora";
@@ -96,7 +97,7 @@ export function Pricing() {
           eyebrow="Cennik"
           title="Jeden system, przejrzysta cena."
           accent="przejrzysta cena."
-          description={installmentsNote}
+          description={pricingNote}
         />
       </div>
 
@@ -105,6 +106,9 @@ export function Pricing() {
           <PricingCard key={plan.name} plan={plan} index={i} />
         ))}
       </div>
+      <p className="mx-auto mt-6 max-w-6xl px-4 text-center text-sm text-muted sm:px-6">
+        {installmentsNote}
+      </p>
     </section>
   );
 }

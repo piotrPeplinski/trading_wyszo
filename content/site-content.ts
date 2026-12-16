@@ -1,7 +1,7 @@
 export const site = {
   brand: "JWFOREX",
   tagline: "Premium Mentoring Group",
-  community: "360+ traderów w społeczności",
+  community: "400+ traderów w społeczności",
   nav: [
     { label: "Strona główna", href: "#top" },
     { label: "Kurs 4.0", href: "#kurs" },
@@ -24,7 +24,7 @@ export const hero = {
   subheadline:
     "Naucz się zaawansowanych konceptów Smart Money, poznaj moją strategię, zadawaj mi pytania bez ograniczeń i bądź częścią spójnej, aktywnej społeczności.",
   ctaPrimary: "Dołącz do JWFOREX",
-  ctaSecondary: "Zobacz jak to działa",
+  ctaSecondary: "Zobacz, jak to działa",
   stats: [
     {
       value: 2022,
@@ -34,8 +34,8 @@ export const hero = {
       decimals: 0,
     },
     { value: 500, suffix: "+", label: "przeszkolonych traderów" },
-    { value: 390, suffix: "+", label: "członków grupy" },
-    { value: 20, suffix: " min", label: "śr. czas odpowiedzi mentora" },
+    { value: 400, suffix: "+", label: "członków grupy" },
+    { value: 20, suffix: "–30 min", label: "zwykły czas odpowiedzi mentora" },
   ],
 };
 
@@ -76,6 +76,7 @@ export const comparisonRows = [
 export const journalVideo = {
   title: "Zobacz, jak działa Dziennik Tradera.",
   label: "Film: Dziennik Tradera",
+  disclaimer: "Trading wiąże się z ryzykiem utraty kapitału. Wyniki nie są gwarantowane.",
   poster: "/video/dziennik-poster.jpg",
   sources: {
     desktop: "/video/dziennik-1080.mp4",
@@ -149,7 +150,7 @@ export const pricingPlans = [
     price: 499,
     period: "/ mies.",
     pill: "30 dni dostępu",
-    description: "Przetestuj grupę nie tracąc początkowej wpłaty.",
+    description: "Przetestuj grupę. Jeśli zostaniesz na stałe, dopłacisz tylko różnicę.",
     highlight: false,
     includedCount: 5,
     journal: "Dziennik Tradera - dostęp na 30 dni",
@@ -162,7 +163,7 @@ export const pricingPlans = [
     period: "/ 3 mies.",
     pill: "ok. 333 PLN za miesiąc",
     description:
-      "Najczęściej wybierany wariant - przedłuż na stale w dowolnym momencie.",
+      "Najczęściej wybierany wariant - przedłuż na stałe w dowolnym momencie.",
     highlight: true,
     badge: "Popularne",
     includedCount: 5,
@@ -189,13 +190,13 @@ export const pricingNote =
   "Ważne! Dołączając na miesiąc lub 3 miesiące nie musisz martwić się o wyrzucenie pieniędzy w błoto. Przedłużenie dostępu na stałe będzie Cię kosztować jedynie różnicę cen względem planu, który wybierzesz, a nie całą kwotę dostępu.";
 
 export const installmentsNote =
-  "Ważne! Dołączając na miesiąc lub 3 miesiące nie musisz martwić się o wyrzucenie pieniędzy w błoto. Przedłużenie dostępu na stałe będzie Cię kosztować jedynie różnicę cen względem planu, który wybierzesz, a nie całą kwotę dostępu.";
+  "Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
 
 export const proof = {
   eyebrow: "Dowody",
   title: "Dziesiątki traderów fundowanych.",
   description:
-    "Nasi kursanci regularnie zdają wyzwania fundowane i odbierają realne wypłaty — to nie przypadkowe wygrane, tylko efekt konsekwentnego trzymania się systemu, którego uczymy.",
+    "Moi kursanci regularnie zdają wyzwania fundowane i odbierają realne wypłaty — to nie przypadkowe wygrane, tylko efekt konsekwentnego trzymania się systemu, którego uczę.",
   cta: "Dołącz do JWFOREX",
   images: [
     "1.png",
@@ -265,7 +266,7 @@ export const faqs = [
   {
     question: "Na jakich rynkach działa strategia?",
     answer:
-      "Zasady SMC, których uczymy, mają zastosowanie na forex, kryptowalutach, surowcach oraz indeksach — mechanika rynku jest wspólna, zmienia się tylko instrument.",
+      "Zasady SMC, których uczę, mają zastosowanie na forex, kryptowalutach, surowcach oraz indeksach — mechanika rynku jest wspólna, zmienia się tylko instrument.",
   },
   {
     question: "Czy kurs jest dla początkujących?",
@@ -275,7 +276,7 @@ export const faqs = [
   {
     question: "Czym różni się to od kanałów z sygnałami?",
     answer:
-      "Nie sprzedajemy sygnałów do kopiowania. Uczymy samodzielnej analizy, dzięki czemu podejmujesz własne decyzje i rozumiesz dlaczego dana transakcja ma sens.",
+      "Nie sprzedaję sygnałów do kopiowania. Uczę samodzielnej analizy, dzięki czemu podejmujesz własne decyzje i rozumiesz dlaczego dana transakcja ma sens.",
   },
   {
     question: "Co jeśli zechcę zmienić plan na wyższy?",
@@ -300,3 +301,6 @@ export const faqs = [
 
 export const riskDisclaimer =
   "Trading instrumentami finansowymi wiąże się z istotnym ryzykiem utraty kapitału i nie jest odpowiedni dla każdego. Treści na tej stronie mają charakter edukacyjny i nie stanowią porady inwestycyjnej.";
+
+export const companyInfo =
+  "Nowa Mentalność sp. z o.o., ul. Letnia 28/2, 62-090 Kiekrz. KRS 0001038074, NIP 7812051468, REGON 525389477.";

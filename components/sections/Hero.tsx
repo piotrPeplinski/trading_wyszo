@@ -1,6 +1,5 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { hero, site } from "@/content/site-content";
@@ -19,14 +18,6 @@ const particles = [
 ];
 
 export function Hero() {
-  const [viewers, setViewers] = useState<number | null>(null);
-
-  useEffect(() => {
-    // client-only random value — computed after mount to avoid SSR hydration mismatch
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setViewers(Math.floor(Math.random() * 26) + 5);
-  }, []);
-
   return (
     <section
       id="top"
@@ -62,17 +53,6 @@ export function Hero() {
       </div>
 
       <div className="mx-auto flex w-full max-w-6xl flex-col items-center px-4 text-center sm:px-6">
-        {viewers && (
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="mb-6 flex items-center gap-2 rounded-full border border-border bg-surface/70 px-4 py-1.5 text-xs text-muted backdrop-blur"
-          >
-            <span className="live-pulse h-2 w-2 rounded-full bg-green" />
-            {viewers} osób ogląda teraz tę stronę
-          </motion.div>
-        )}
 
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -120,7 +100,7 @@ export function Hero() {
             {hero.ctaPrimary} <ArrowRight size={18} />
           </Button>
           <a
-            href="#kurs"
+            href="#film"
             className="inline-flex h-13 items-center gap-2 rounded-full px-7 text-base font-medium text-muted transition-colors hover:text-ink"
           >
             {hero.ctaSecondary} <ChevronDown size={16} />

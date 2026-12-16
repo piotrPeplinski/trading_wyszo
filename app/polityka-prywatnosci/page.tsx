@@ -18,7 +18,7 @@ export default function PolitykaPrywatnosciPage() {
             SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, REGON 525389477, NIP 7812051468, KRS
             0001038074, ul. Letnia 28/2, Kiekrz 62-090.
           </li>
-          <li>Adres kontaktowy poczty elektronicznej operatora: jwforex11@gmail.pl</li>
+          <li>Adres kontaktowy poczty elektronicznej operatora: jwforex11@gmail.com</li>
           <li>Operator jest Administratorem Twoich danych osobowych w odniesieniu do danych podanych dobrowolnie w Serwisie.</li>
           <li>
             Serwis wykorzystuje dane osobowe w następujących celach:

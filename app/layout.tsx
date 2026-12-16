@@ -25,7 +25,7 @@ const outfit = Outfit({
 const siteUrl = "https://landing.jwforex.pl";
 const title = "JWFOREX — Premium Mentoring Group";
 const description =
-  "Kurs 4.0 i mentoring tradingowy oparty na Smart Money Concepts. Bez sprzedawania sygnałów — uczymy samodzielnej analizy rynku.";
+  "Kurs 4.0 i mentoring tradingowy oparty na Smart Money Concepts. Bez sprzedawania sygnałów. Uczę samodzielnej analizy rynku.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -72,6 +72,9 @@ export default function RootLayout({
             __html: `(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}})()`,
           }}
         />
+        <noscript>
+          <style>{`[style*="opacity:0"]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
       </head>
       <body className="min-h-full flex flex-col bg-bg text-ink">
         <div className="ambient-glow" aria-hidden="true" />

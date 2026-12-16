@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { BookOpen, Menu, X } from "lucide-react";
 import { site } from "@/content/site-content";
@@ -13,6 +14,10 @@ import { cn, scrollToId } from "@/lib/utils";
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const isHome = usePathname() === "/";
+  const anchorBase = isHome ? "" : "/";
+  const goToPricing = () =>
+    isHome ? scrollToId("cennik") : window.location.assign("/#cennik");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -32,11 +37,11 @@ export function Navbar() {
         className={cn(
           "mx-auto flex max-w-7xl items-center justify-between rounded-2xl border px-4 transition-all duration-300 sm:px-6",
           scrolled
-            ? "border-[#2f3431] bg-[#0a0a0a]/80 py-2 shadow-lg shadow-black/20 backdrop-blur-md"
-            : "border-transparent bg-[#0a0a0a]/80 py-3 backdrop-blur-md"
+            ? "border-[#2f3431] bg-[#0a0a0a]/95 py-2 shadow-lg shadow-black/20 backdrop-blur-md"
+            : "border-transparent bg-[#0a0a0a]/95 py-3 backdrop-blur-md"
         )}
       >
-        <a href="#top" className="flex items-center">
+        <a href={anchorBase + "#top"} className="flex items-center">
           <Image
             src="/jw-logo-mark.png"
             alt={site.brand}
@@ -61,7 +66,7 @@ export function Navbar() {
             ) : (
               <a
                 key={item.href}
-                href={item.href}
+                href={anchorBase + item.href}
                 className="rounded-full border border-[#2f3431] px-3.5 py-2 text-sm font-medium text-[#a7ada6] transition-colors hover:border-green hover:text-green"
               >
                 {item.label}
@@ -72,7 +77,7 @@ export function Navbar() {
 
         <div className="hidden items-center gap-3 xl:flex">
           <ThemeToggle className="border-[#2f3431] text-[#a7ada6] hover:text-[#f1f3ef]" />
-          <Button size="md" onClick={() => scrollToId("cennik")}>
+          <Button size="md" onClick={goToPricing}>
             Dołącz teraz
           </Button>
         </div>
@@ -113,7 +118,7 @@ export function Navbar() {
                 ) : (
                   <a
                     key={item.href}
-                    href={item.href}
+                    href={anchorBase + item.href}
                     onClick={() => setMobileOpen(false)}
                     className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#a7ada6] transition-colors hover:bg-[#191c1a] hover:text-[#f1f3ef]"
                   >
@@ -125,7 +130,7 @@ export function Navbar() {
                 className="mt-2 w-full"
                 onClick={() => {
                   setMobileOpen(false);
-                  scrollToId("cennik");
+                  goToPricing();
                 }}
               >
                 Dołącz teraz

@@ -25,7 +25,7 @@ export function Course() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Kurs 4.0"
-          title="Kompletny program nauki, a nie po prostu kolejna dawka nic nie wnoszącej wiedzy technicznej."
+          title="Kompletny program nauki, a nie po prostu kolejna dawka nic niewnoszącej wiedzy technicznej."
           accent="Kompletny program nauki,"
           description="Od podstaw struktury rynku po przetestowane systemy SMC — wszystko poukładane w jedną ścieżkę nauki."
         />
