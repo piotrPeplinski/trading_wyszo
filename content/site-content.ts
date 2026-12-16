@@ -25,11 +25,6 @@ export const hero = {
     "W większości grup płacisz i zostajesz sam. Ja uczę Cię mojego systemu od A do Z i odpowiadam na Twoje pytania, praktycznie zawsze w 20–30 minut.",
   ctaPrimary: "Dołącz do JW Trading",
   ctaSecondary: "Zobacz, jak to działa",
-  highlights: [
-    "Płacisz raz, to nie subskrypcja",
-    "Odpowiadam zwykle w 20–30 minut",
-    "Bez sygnałów, uczysz się tradować sam",
-  ],
   stats: [
     {
       value: 2022,
@@ -61,7 +56,7 @@ export const journalVideo = {
 export const planBenefits = [
   "E-book ‘Mistrzostwo SMC’",
   "Mentoring",
-  "Codzienne analizy na żywo",
+  "Codzienne analizy",
   "Dostęp do aktywnej grupy",
   "Konsultacja 1:1",
 ];
@@ -139,7 +134,7 @@ export const proof = {
 };
 
 export const proofDisclaimer =
-  "Certyfikaty i wypłaty pochodzą od członków społeczności i mają charakter poglądowy. Trading wiąże się z ryzykiem utraty kapitału — wyniki nie są gwarantowane.";
+  "Certyfikaty i wypłaty pochodzą od członków społeczności. Trading wiąże się z ryzykiem utraty kapitału — wyniki nie są gwarantowane.";
 
 export const testimonials = [
   {
@@ -211,6 +206,11 @@ export const faqs = [
     question: "Czemu nie ma miesięcznego planu?",
     answer:
       "Bo miesiąc to za krótko, żeby wyciągnąć z grupy realną wartość. Trzeba przerobić materiał, przećwiczyć go na wykresie, popełnić swoje błędy i omówić je ze mną. Po czterech tygodniach większość osób dopiero się rozkręca, dlatego najkrótszy plan to 3 miesiące.",
+  },
+  {
+    question: "Dla kogo ta grupa nie jest?",
+    answer:
+      "Dla kogoś, kto szuka sygnałów do kopiowania albo liczy na szybkie pieniądze. I dla kogoś, kto chce, żebym zrobił to za niego. Ja Ci wszystko wytłumaczę, odpowiem na każde pytanie i pokażę, co poprawić, ale materiał musisz przerobić sam i sam usiąść do wykresu. Jeśli jesteś gotowy włożyć w to kilka miesięcy pracy, to dogadamy się.",
   },
   {
     question: "Na jakich rynkach działa strategia?",
@@ -344,4 +344,10 @@ export const system = {
       height: 804,
     },
   },
+};
+
+export const mobileCta = {
+  price: "Od 999 zł",
+  note: "płacisz raz",
+  cta: "Dołącz",
 };

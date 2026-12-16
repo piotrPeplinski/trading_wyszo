@@ -6,7 +6,6 @@ import { hero } from "@/content/site-content";
 import { HeroPerks } from "@/components/sections/HeroPerks";
 import { Button } from "@/components/ui/Button";
 import { HeroVideo } from "@/components/sections/HeroVideo";
-import { HeroHighlights } from "@/components/sections/HeroHighlights";
 import { scrollToId } from "@/lib/utils";
 
 const particles = [
@@ -106,7 +105,6 @@ export function Hero() {
           </a>
         </motion.div>
 
-        <HeroHighlights />
         <HeroVideo />
       </div>
     </section>

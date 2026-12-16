@@ -4,6 +4,7 @@ import { Hero } from "@/components/sections/Hero";
 import { NoSignals } from "@/components/sections/NoSignals";
 import { System } from "@/components/sections/System";
 import { CursorGlow } from "@/components/ui/CursorGlow";
+import { MobileCta } from "@/components/ui/MobileCta";
 import { StatsStrip } from "@/components/sections/StatsStrip";
 import { Proof } from "@/components/sections/Proof";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -26,6 +27,7 @@ export default function Home() {
         <FAQ />
       </main>
       <Footer />
+      <MobileCta />
     </>
   );
 }
