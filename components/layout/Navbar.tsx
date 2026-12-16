@@ -53,7 +53,7 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="flex items-center gap-1.5 rounded-full border border-green/30 px-3 py-1.5 font-mono text-[11px] font-medium uppercase tracking-wider text-green transition-colors hover:border-green"
+                className="flex items-center gap-1.5 rounded-full border border-green/30 px-3.5 py-2 text-sm font-medium text-green transition-colors hover:border-green"
               >
                 <BookOpen size={15} />
                 {item.label}
@@ -62,7 +62,7 @@ export function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
-                className="rounded-full border border-[#2f3431] px-3 py-1.5 font-mono text-[11px] font-medium uppercase tracking-wider text-[#a7ada6] transition-colors hover:border-green hover:text-green"
+                className="rounded-full border border-[#2f3431] px-3.5 py-2 text-sm font-medium text-[#a7ada6] transition-colors hover:border-green hover:text-green"
               >
                 {item.label}
               </a>
