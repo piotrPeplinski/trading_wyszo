@@ -1,4 +1,4 @@
-import { instagramProof, site, testimonials, testimonialsDisclaimer } from "@/content/site-content";
+import { instagramProof, testimonials, testimonialsDisclaimer } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionAurora } from "@/components/ui/SectionAurora";
 import { TestimonialTab } from "@/components/sections/TestimonialTab";
@@ -30,7 +30,7 @@ export const Testimonials = () => (
     </div>
     <p className="mt-6 text-center">
       <a
-        href={site.contact.instagramUrl}
+        href={instagramProof.testimonialsUrl}
         target="_blank"
         rel="noopener noreferrer"
         className="text-sm font-semibold text-green-ink underline-offset-4 hover:underline"

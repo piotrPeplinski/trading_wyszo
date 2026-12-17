@@ -119,7 +119,7 @@ export const pricingPlans = [
 ];
 
 export const pricingNote =
-  "Każdy plan opłacasz jednorazowo, nic nie odnawia się samo. Zaczynasz od 3 albo 6 miesięcy i chcesz zostać na zawsze? Dopłacasz tylko różnicę do Lifetime.";
+  "Każdy plan opłacasz jednorazowo, nic nie odnawia się samo. Zaczynasz od 3 albo 6 miesięcy i chcesz zostać na zawsze? Dopłacasz tylko różnicę do Lifetime. Link do grupy dostajesz od razu po zapłacie.";
 
 export const installmentsNote =
   "Ceny są zwolnione z VAT. Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
@@ -218,6 +218,22 @@ export const faqs = [
     question: "Czy to jest subskrypcja?",
     answer:
       "Nie. Każdy plan to płatność jednorazowa i nic nie pobiera się automatycznie. Jeśli zaczniesz od krótszego planu i będziesz chciał zostać na zawsze, dopłacasz tylko różnicę do dostępu lifetime.",
+  },
+  {
+    question: "Co się dzieje po zapłacie?",
+    answer: "Link do grupy dostajesz od razu. Wchodzisz i masz kurs, analizy, case studies i możliwość zadawania pytań.",
+  },
+  {
+    question: "Jak wygląda konsultacja 1:1?",
+    answer: "To godzina tylko dla Ciebie, w planie Lifetime. Omawiamy Twoje problemy i pytania, a potem układamy Ci plan działania.",
+  },
+  {
+    question: "Co się dzieje po 3 albo 6 miesiącach?",
+    answer: "Jeśli nie przedłużysz, tracisz dostęp do całej grupy. Nic nie pobiera się samo, a jeśli chcesz zostać na zawsze, dopłacasz tylko różnicę do Lifetime.",
+  },
+  {
+    question: "Ile kapitału potrzebuję na start?",
+    answer: "Nie musisz mieć dużego rachunku. Dzisiaj można tradować na koncie fundowanym: zdajesz wyzwanie (jest płatne osobno, u firmy fundującej) i dostajesz kapitał firmy, a zyskiem się z nią dzielisz. Dlatego bardziej od wielkości portfela liczy się umiejętność zyskownego tradingu, a w kontach fundowanych się specjalizujemy.",
   },
   {
     question: "Czemu nie ma miesięcznego planu?",
@@ -386,11 +402,11 @@ export const instagramProof = {
   heroLine: "4200 obserwujących, uczę od 2023",
   title: "To wszystko jest publiczne.",
   description: "Nie musisz mi wierzyć na słowo. Wejdź na mojego Instagrama i sprawdź sam.",
-  // Docelowo każdy kafelek prowadzi do konkretnej wyróżnionej relacji.
   tiles: [
-    { label: "Opinie", detail: "Co piszą ludzie z grupy", href: "https://instagram.com/jw.forex" },
-    { label: "Wyniki", detail: "Certyfikaty i wypłaty członków", href: "https://instagram.com/jw.forex" },
-    { label: "Pozycje 2026", detail: "Jak traduję na bieżąco", href: "https://instagram.com/jw.forex" },
+    { label: "Opinie", detail: "Co piszą ludzie z grupy", href: "https://www.instagram.com/stories/highlights/17913322841685379/" },
+    { label: "Wyniki", detail: "Certyfikaty i wypłaty członków", href: "https://www.instagram.com/stories/highlights/17983273541885461/" },
+    { label: "Starsze wyniki", detail: "Jak to szło wcześniej", href: "https://www.instagram.com/stories/highlights/18008788691751790/" },
   ],
-  allTestimonials: "Więcej opinii na Instagramie",
+  allTestimonials: "Około 100 opinii na Instagramie",
+  testimonialsUrl: "https://www.instagram.com/stories/highlights/17913322841685379/",
 };
