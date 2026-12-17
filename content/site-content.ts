@@ -122,7 +122,7 @@ export const pricingNote =
   "Każdy plan opłacasz jednorazowo, nic nie odnawia się samo. Zaczynasz od 3 albo 6 miesięcy i chcesz zostać na zawsze? Dopłacasz tylko różnicę do Lifetime. Link do grupy dostajesz od razu po zapłacie.";
 
 export const installmentsNote =
-  "Ceny są zwolnione z VAT. Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
+  "Podane ceny są końcowe. Możesz zapłacić w ratach 0% z PayU albo później z PayPo. Metodę wybierasz przy płatności.";
 
 export const proof = {
   eyebrow: "Dowody",
