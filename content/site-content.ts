@@ -18,7 +18,14 @@ export const site = {
 };
 
 export const hero = {
-  perks: ["Szybkie odpowiedzi", "Spójna grupa", "Analizy rynku", "Kurs od A do Z"],
+  perksTitle: "Jeden dostęp, a w nim:",
+  perks: [
+    "Kurs + 240 stron e-booka",
+    "Pytania bez limitu",
+    "Codzienne analizy",
+    "Case studies",
+    "Dziennik Tradera",
+  ],
   headline: ["Wreszcie masz mentora,", "który Ci odpisuje."],
   shimmerWord: "który Ci odpisuje.",
   subheadline:
@@ -323,6 +330,7 @@ export const system = {
       height: 492,
     },
     delay: "Odpowiedź po 4 minutach",
+    delayNote: "Nie zawsze będzie aż tak szybko, ale 90% pytań dostaje odpowiedź w ciągu 20–30 minut.",
   },
   analyses: {
     title: "Moje analizy, codziennie",

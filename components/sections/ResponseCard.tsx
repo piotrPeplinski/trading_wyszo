@@ -3,7 +3,7 @@ import { Clock, MessagesSquare } from "lucide-react";
 import { system } from "@/content/site-content";
 
 export const ResponseCard = () => {
-  const { title, description, time, unit, image, delay } = system.response;
+  const { title, description, time, unit, image, delay, delayNote } = system.response;
 
   return (
     <article className="grid items-center gap-8 rounded-2xl border border-green/50 bg-surface p-6 shadow-[0_0_60px_-24px] shadow-green/60 sm:p-8 lg:col-span-6 lg:grid-cols-5 lg:gap-10">
@@ -22,6 +22,7 @@ export const ResponseCard = () => {
         <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-green/30 bg-green/10 px-3 py-1.5 text-xs font-semibold text-green-ink">
           <Clock size={14} /> {delay}
         </p>
+        <p className="mt-3 text-xs leading-relaxed text-muted">{delayNote}</p>
       </div>
       <a
         href={image.src}
