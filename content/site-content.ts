@@ -3,7 +3,6 @@ export const site = {
   tagline: "Premium Mentoring Group",
   community: "400+ traderów w społeczności",
   nav: [
-    { label: "Strona główna", href: "#top" },
     { label: "Jak to działa?", href: "#kurs" },
     { label: "Opinie", href: "#opinie" },
     { label: "Cennik", href: "#cennik" },
@@ -29,12 +28,12 @@ export const hero = {
   headline: ["Wreszcie masz mentora,", "który Ci odpisuje."],
   shimmerWord: "który Ci odpisuje.",
   subheadline:
-    "W większości grup płacisz i zostajesz sam. Ja uczę Cię mojego systemu od A do Z i odpowiadam na Twoje pytania, praktycznie zawsze w 20–30 minut.",
+    "W większości grup płacisz i zostajesz sam. Ja uczę Cię mojego systemu od A do Z i odpowiadam na Twoje pytania. 90% z nich dostaje odpowiedź w 30 minut.",
   ctaPrimary: "Dołącz do JW Trading",
   ctaSecondary: "Zobacz, jak to działa",
   stats: [
     {
-      value: 2022,
+      value: 2023,
       suffix: "",
       prefix: "",
       label: "rok założenia grupy",
@@ -42,7 +41,7 @@ export const hero = {
     },
     { value: 500, suffix: "+", label: "przeszkolonych traderów" },
     { value: 400, suffix: "+", label: "członków grupy" },
-    { value: 20, suffix: "–30 min", label: "zwykły czas odpowiedzi mentora" },
+    { value: 90, suffix: "%", label: "pytań z odpowiedzią w 30 minut" },
   ],
 };
 
@@ -129,25 +128,25 @@ export const proof = {
   eyebrow: "Dowody",
   title: "Dziesiątki traderów fundowanych.",
   description:
-    "Moi kursanci regularnie zdają wyzwania fundowane i odbierają realne wypłaty — to nie przypadkowe wygrane, tylko efekt konsekwentnego trzymania się systemu, którego uczę.",
+    "Certyfikaty z FTMO, FundedNext, The5ers i innych firm, przysłane przez członków grupy. Większość ludzi w tradingu traci, a to są ci, którym się udało przejść wyzwanie.",
   cta: "Dołącz do JW Trading",
   images: [
-    "1.png",
-    "2.png",
-    "3.png",
-    "4.png",
-    "5.png",
-    "6.png",
-    "7.png",
-    "8.png",
-    "9.png",
-    "10.png",
-    "16.png",
-    "17.png",
-    "18.png",
-    "19.png",
-    "20.png",
-    "21.png",
+    "cert-1.png",
+    "cert-2.png",
+    "cert-3.png",
+    "cert-4.png",
+    "cert-5.png",
+    "cert-6.png",
+    "cert-7.png",
+    "cert-8.png",
+    "cert-9.png",
+    "cert-10.png",
+    "cert-16.png",
+    "cert-17.png",
+    "cert-18.png",
+    "cert-19.png",
+    "cert-20.png",
+    "cert-21.png",
   ],
 };
 
@@ -238,7 +237,7 @@ export const faqs = [
   {
     question: "Czy kurs jest dla początkujących?",
     answer:
-      "Tak. Program prowadzi od podstaw struktury rynku aż po zaawansowane, przetestowane systemy — nie musisz mieć wcześniejszego doświadczenia.",
+      "Tak. Zaczynamy od zera, od tego, jak czytać wykres, a kończymy na moich modelach wejścia. Nie musisz nic umieć na start, a jak się na czymś zatrzymasz, to pytasz.",
   },
   {
     question: "Czym różni się to od kanałów z sygnałami?",
@@ -253,7 +252,7 @@ export const faqs = [
   {
     question: "Jak szybko dostanę odpowiedź od mentora?",
     answer:
-      "Praktycznie zawsze odpowiadam w ciągu 20–30 minut. Rzadko trwa to dłużej. Pytania zadajesz bez limitu.",
+      "90% pytań dostaje odpowiedź w 30 minut. Czasem trwa to dłużej. Pytania zadajesz bez limitu.",
   },
   {
     question: "Czy mogę zapłacić w ratach?",
@@ -262,7 +261,7 @@ export const faqs = [
   {
     question: "Ile czasu zajmie mi codzienny trading?",
     answer:
-      "Wszystko zależy od wybranej ścieżki. Pasywny swing trading realnie zajmuje 10-15 minut pracy na wykresie dziennie. Jest to ekstremalnie efektywny czasowo system. Aktywny day trading to realnie około 1.5h pracy na wykresie dziennie.",
+      "Zależy, jak chcesz tradować. Przy swing tradingu to 10–15 minut dziennie, da się to pogodzić z pracą. Przy day tradingu licz około półtorej godziny przy wykresie.",
   },
 ];
 
@@ -302,8 +301,8 @@ export const noSignals = {
 
 export const system = {
   eyebrow: "Jak to działa?",
-  title: "Pytasz, uczysz się, patrzysz, wdrażasz.",
-  accent: "wdrażasz.",
+  title: "Co dostajesz w grupie.",
+  accent: "w grupie.",
   description: "Pięć rzeczy, na których stoi ta grupa.",
   course: {
     title: "Cały system od A do Z",
@@ -317,11 +316,22 @@ export const system = {
       { title: "Tradujesz po swojemu", detail: "Własny styl, plan i przykłady pozycji" },
     ],
   },
+  journal: {
+    title: "Dziennik Tradera",
+    description:
+      "Mój dziennik jest w każdym planie. Zapisujesz pozycje, masz kalendarz, statystyki i plan tradingowy, więc widzisz, co Ci działa, a co kosztuje Cię pieniądze.",
+    image: {
+      src: "/landing/dziennik.webp",
+      alt: "Pulpit Dziennika Tradera: skuteczność, średnie RR i krzywa kapitału",
+      width: 1080,
+      height: 930,
+    },
+  },
   response: {
     title: "Pracujesz ze mną",
     description:
-      "Pytasz, o co chcesz i ile chcesz. W większości grup na odpowiedź się czeka, u mnie praktycznie zawsze masz ją w pół godziny.",
-    time: "20–30",
+      "Pytasz, o co chcesz i ile chcesz. W większości grup na odpowiedź się czeka, u mnie 90% pytań ma odpowiedź w 30 minut.",
+    time: "30",
     unit: "minut do odpowiedzi",
     image: {
       src: "/landing/odpowiedz.webp",
@@ -330,7 +340,7 @@ export const system = {
       height: 492,
     },
     delay: "Odpowiedź po 4 minutach",
-    delayNote: "Nie zawsze będzie aż tak szybko, ale 90% pytań dostaje odpowiedź w ciągu 20–30 minut.",
+    delayNote: "Nie zawsze będzie aż tak szybko, ale 90% pytań dostaje odpowiedź w 30 minut.",
   },
   analyses: {
     title: "Moje analizy, codziennie",
@@ -369,4 +379,18 @@ export const mobileCta = {
   price: "Od 999 zł",
   note: "płacisz raz",
   cta: "Dołącz",
+};
+
+
+export const instagramProof = {
+  heroLine: "4200 obserwujących, uczę od 2023",
+  title: "To wszystko jest publiczne.",
+  description: "Nie musisz mi wierzyć na słowo. Wejdź na mojego Instagrama i sprawdź sam.",
+  // Docelowo każdy kafelek prowadzi do konkretnej wyróżnionej relacji.
+  tiles: [
+    { label: "Opinie", detail: "Co piszą ludzie z grupy", href: "https://instagram.com/jw.forex" },
+    { label: "Wyniki", detail: "Certyfikaty i wypłaty członków", href: "https://instagram.com/jw.forex" },
+    { label: "Pozycje 2026", detail: "Jak traduję na bieżąco", href: "https://instagram.com/jw.forex" },
+  ],
+  allTestimonials: "Więcej opinii na Instagramie",
 };

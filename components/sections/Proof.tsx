@@ -8,6 +8,7 @@ import { proof, proofDisclaimer } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionAurora } from "@/components/ui/SectionAurora";
 import { Button } from "@/components/ui/Button";
+import { InstagramStrip } from "@/components/sections/InstagramStrip";
 import { Marquee } from "@/components/ui/Marquee";
 import { scrollToId } from "@/lib/utils";
 
@@ -167,6 +168,8 @@ export function Proof() {
         <div className="pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-bg to-transparent sm:w-32" />
         <div className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-bg to-transparent sm:w-32" />
       </motion.div>
+
+      <InstagramStrip />
 
       <p className="mx-auto mt-8 max-w-2xl px-4 text-center text-xs leading-relaxed text-muted-2 sm:px-6">
         {proofDisclaimer}

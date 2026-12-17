@@ -38,13 +38,13 @@ export const metadata: Metadata = {
     siteName: "JWFOREX",
     locale: "pl_PL",
     type: "website",
-    images: [{ url: "/jw_nobg.png", width: 500, height: 500, alt: "JWFOREX" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "JW Trading: wreszcie masz mentora, który Ci odpisuje" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description,
-    images: ["/jw_nobg.png"],
+    images: ["/og.jpg"],
   },
 };
 

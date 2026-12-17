@@ -5,6 +5,7 @@ import { ArrowRight, ChevronDown } from "lucide-react";
 import { hero } from "@/content/site-content";
 import { HeroPerks } from "@/components/sections/HeroPerks";
 import { Button } from "@/components/ui/Button";
+import { HeroInstagram } from "@/components/sections/HeroInstagram";
 import { HeroVideo } from "@/components/sections/HeroVideo";
 import { scrollToId } from "@/lib/utils";
 
@@ -55,6 +56,7 @@ export function Hero() {
       <div className="mx-auto flex w-full max-w-7xl flex-col items-center px-4 text-center sm:px-6">
 
         <motion.div
+          className="hidden sm:block"
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
@@ -66,7 +68,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-6 max-w-4xl font-display text-4xl leading-[1.05] text-ink sm:text-5xl md:text-[4rem]"
+          className="max-w-4xl font-display sm:mt-6 text-4xl leading-[1.05] text-ink sm:text-5xl md:text-[4rem]"
         >
           {hero.headline.map((line, i) => (
             <span key={i} className="block">
@@ -104,6 +106,12 @@ export function Hero() {
             {hero.ctaSecondary} <ChevronDown size={16} />
           </a>
         </motion.div>
+
+        <HeroInstagram />
+
+        <div className="mt-8 sm:hidden">
+          <HeroPerks />
+        </div>
 
         <HeroVideo />
       </div>

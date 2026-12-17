@@ -5,11 +5,11 @@ interface StatItemProps {
 }
 
 export const StatItem = ({ stat }: StatItemProps) => (
-  <span className="flex items-center gap-2 whitespace-nowrap px-4 text-sm leading-5">
-    <span className="font-bold text-green-ink">
+  <li className="flex flex-col items-center gap-1 px-2 text-center">
+    <span className="font-display text-2xl font-extrabold text-green-ink sm:text-3xl">
       {stat.value}
       {stat.suffix}
     </span>
-    <span className="text-muted">{stat.label}</span>
-  </span>
+    <span className="text-xs leading-snug text-muted sm:text-sm">{stat.label}</span>
+  </li>
 );

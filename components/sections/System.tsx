@@ -29,6 +29,9 @@ export const System = () => (
         <BentoCard {...system.community} className="lg:col-span-3">
           <CommunityVisual />
         </BentoCard>
+        <BentoCard {...system.journal} className="lg:col-span-6">
+          <ShotVisual image={system.journal.image} large />
+        </BentoCard>
       </div>
     </div>
   </section>
