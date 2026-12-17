@@ -10,6 +10,5 @@ export const HeroVideo = () => (
         label={heroVideo.label}
       />
     </div>
-    <p className="mt-4 text-sm text-muted">{heroVideo.title}</p>
   </div>
 );

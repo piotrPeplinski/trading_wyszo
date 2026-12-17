@@ -47,7 +47,6 @@ export const hero = {
 
 
 export const heroVideo = {
-  title: "Zobacz, jak grupa wygląda w środku.",
   label: "Film: JW Trading od środka",
   poster: "/video/grupa-poster.jpg",
   sources: {
@@ -159,6 +158,7 @@ export const testimonials = [
     date: "czerwiec 2026",
     avatar: "/landing/avatar-kamil.webp",
     src: "/landing/opinia-kamil.webp",
+    excerpt: "Największą wartością, jaką dał mi ten system, nie są nawet wyniki finansowe, ale spokój, klarowność działania…",
     alt: "Opinia: Kamil D.",
     width: 1190,
     height: 529,
@@ -168,6 +168,7 @@ export const testimonials = [
     date: "maj 2026",
     avatar: "/landing/avatar-magdalena.webp",
     src: "/landing/opinia-magdalena.webp",
+    excerpt: "JW słucha swoich kursantów, „czuje ich” i bardziej ogarnia ich mental niż oni sami.",
     alt: "Opinia: Magdalena C.",
     width: 1173,
     height: 206,
@@ -177,6 +178,7 @@ export const testimonials = [
     date: "czerwiec 2025",
     avatar: "/landing/avatar-aga.webp",
     src: "/landing/opinia-aga.webp",
+    excerpt: "Wszystko jest tłumaczone prostym językiem, zero lania wody.",
     alt: "Opinia: Aga",
     width: 1177,
     height: 356,
@@ -186,6 +188,7 @@ export const testimonials = [
     date: "październik 2025",
     avatar: "/landing/avatar-damian.webp",
     src: "/landing/opinia-damian.webp",
+    excerpt: "…nie ma szans, żeby nie ogarnąć tego wszystkiego z taką społecznością jaka tu jest.",
     alt: "Opinia: Damian",
     width: 1198,
     height: 187,
@@ -195,6 +198,7 @@ export const testimonials = [
     date: "marzec 2025",
     avatar: "/landing/avatar-agat.webp",
     src: "/landing/opinia-agat.webp",
+    excerpt: "Jestem na grupie już prawie drugi miesiąc i widzę spory progres u siebie…",
     alt: "Opinia: agat",
     width: 1206,
     height: 197,
@@ -204,6 +208,7 @@ export const testimonials = [
     date: "marzec 2025",
     avatar: "/landing/avatar-sliwka.webp",
     src: "/landing/opinia-sliwka.webp",
+    excerpt: "…każdy kto chce zająć się tradingiem powinien trafić na takiego mentora jak Ty!",
     alt: "Opinia: sliwka_TP",
     width: 1188,
     height: 173,
@@ -233,7 +238,11 @@ export const faqs = [
   },
   {
     question: "Ile kapitału potrzebuję na start?",
-    answer: "Nie musisz mieć dużego rachunku. Dzisiaj można tradować na koncie fundowanym: zdajesz wyzwanie (jest płatne osobno, u firmy fundującej) i dostajesz kapitał firmy, a zyskiem się z nią dzielisz. Dlatego bardziej od wielkości portfela liczy się umiejętność zyskownego tradingu, a w kontach fundowanych się specjalizujemy.",
+    answer: "Nie musisz mieć dużego rachunku. Dzisiaj można tradować na koncie fundowanym, czyli na kapitale firmy. Dlatego bardziej od wielkości portfela liczy się umiejętność zyskownego tradingu, a w kontach fundowanych się specjalizujemy.",
+  },
+  {
+    question: "Czy mogę dostać zwrot?",
+    answer: "Dostęp do grupy to treść cyfrowa. Zwrot jest możliwy tylko zaraz po płatności, dopóki nie wszedłeś jeszcze na Discorda. Po wejściu zwrotów nie ma. Szczegóły są w §4 regulaminu.",
   },
   {
     question: "Czemu nie ma miesięcznego planu?",
@@ -406,6 +415,6 @@ export const instagramProof = {
     { label: "Wyniki", detail: "Certyfikaty i wypłaty członków", href: "https://www.instagram.com/stories/highlights/17983273541885461/" },
     { label: "Starsze wyniki", detail: "Jak to szło wcześniej", href: "https://www.instagram.com/stories/highlights/18008788691751790/" },
   ],
-  allTestimonials: "Około 100 opinii na Instagramie",
+  allTestimonials: "Zobacz 100 opinii na Instagramie",
   testimonialsUrl: "https://www.instagram.com/stories/highlights/17913322841685379/",
 };
