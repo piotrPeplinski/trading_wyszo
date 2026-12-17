@@ -41,7 +41,7 @@ export const hero = {
     },
     { value: 500, suffix: "+", label: "przeszkolonych traderów" },
     { value: 400, suffix: "+", label: "członków grupy" },
-    { value: 90, suffix: "%", label: "pytań z odpowiedzią w 30 minut" },
+    { value: 90, suffix: "%", label: "odpowiedzi w 30 min" },
   ],
 };
 
@@ -128,7 +128,7 @@ export const proof = {
   eyebrow: "Dowody",
   title: "Dziesiątki traderów fundowanych.",
   description:
-    "Certyfikaty z FTMO, FundedNext, The5ers i innych firm, przysłane przez członków grupy. Większość ludzi w tradingu traci, a to są ci, którym się udało przejść wyzwanie.",
+    "Certyfikaty z FTMO, FundedNext, The5ers i innych firm, przysłane przez członków grupy.",
   cta: "Dołącz do JW Trading",
   images: [
     "cert-1.png",
