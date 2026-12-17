@@ -1,3 +1,4 @@
+import { HeroPerks } from "@/components/sections/HeroPerks";
 import { system } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BentoCard } from "@/components/sections/BentoCard";
@@ -13,8 +14,10 @@ export const System = () => (
         eyebrow={system.eyebrow}
         title={system.title}
         accent={system.accent}
-        description={system.description}
       />
+      <div className="mt-6 sm:mt-8">
+        <HeroPerks />
+      </div>
       <div className="mt-10 grid gap-5 sm:mt-14 lg:grid-cols-6">
         <ResponseCard />
         <BentoCard {...system.course} className="lg:col-span-3">

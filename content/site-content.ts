@@ -319,7 +319,6 @@ export const system = {
   eyebrow: "Jak to działa?",
   title: "Co dostajesz w grupie.",
   accent: "w grupie.",
-  description: "Pięć rzeczy, na których stoi ta grupa.",
   course: {
     title: "Cały system od A do Z",
     description:
