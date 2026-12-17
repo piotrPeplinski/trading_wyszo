@@ -14,7 +14,7 @@ export function FAQ() {
         <SectionHeading
           eyebrow="FAQ"
           title="Najczęstsze pytania."
-          description="Wszystko, czego potrzebujesz, żeby podjąć świadomą decyzję."
+          accent="pytania."
         />
 
         <Accordion.Root type="single" collapsible className="mt-8 flex flex-col gap-3 sm:mt-12">

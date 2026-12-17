@@ -39,7 +39,7 @@ const LoginPage = async ({ searchParams }: PageProps<"/login">) => {
 
           <p className="mt-4 text-sm leading-relaxed text-muted">
             Zapisuj pozycje, śledź statystyki i prowadź swój plan tradingowy —
-            dostęp dla członków grupy JWFOREX.
+            dostęp dla członków grupy JW Trading.
           </p>
 
           {message && (
@@ -63,7 +63,7 @@ const LoginPage = async ({ searchParams }: PageProps<"/login">) => {
           </a>
 
           <p className="mt-4 text-center text-xs text-muted-2">
-            Dostęp wyłącznie dla członków grupy JWFOREX.
+            Dostęp wyłącznie dla członków grupy JW Trading.
           </p>
 
           <p className="mt-6 text-center text-sm">

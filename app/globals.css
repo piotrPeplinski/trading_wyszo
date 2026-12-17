@@ -20,6 +20,7 @@
 @theme inline {
   --font-sans: var(--font-inter);
   --font-display: var(--font-space);
+  --font-mono: var(--font-jetbrains);
 
   --animate-shimmer: shimmer 3.2s linear infinite;
   --animate-marquee: marquee 38s linear infinite;
@@ -356,4 +357,200 @@ body {
   --color-chart-tooltip-background: var(--chart-tooltip-background);
   --color-chart-tooltip-foreground: var(--chart-tooltip-foreground);
   --color-chart-tooltip-muted: var(--chart-tooltip-muted);
+}
+
+/* ---------- Landing theme (spójny z algo.jwforex.pl) ----------
+   Działa tylko na stronach z <main class="landing">, więc Dziennik Tradera
+   zachowuje dotychczasowy wygląd. */
+:root:has(.landing) {
+  --color-green: #baff72;
+}
+
+:root:has(.landing):not([data-theme="light"]) {
+  --color-bg: #0a0a0a;
+  --color-bg-soft: #101112;
+  --color-surface: #121413;
+  --color-surface-2: #191c1a;
+  --color-border: #232624;
+  --color-ink: #f1f3ef;
+  --color-muted: #a7ada6;
+  --color-muted-2: #858d84;
+  --color-green-ink: #baff72;
+  --color-green-soft: #182012;
+  --color-gold: #8fd94a;
+  --color-gold-ink: #8fd94a;
+  --ambient-glow:
+    radial-gradient(80% 60% at 70% 20%, rgba(186, 255, 114, 0.08), transparent),
+    linear-gradient(rgba(255, 255, 255, 0.027) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.027) 1px, transparent 1px) 0 0 / 56px 56px;
+}
+
+.landing .eyebrow::before {
+  content: "// ";
+  opacity: 0.8;
+}
+
+:root:not([data-theme="light"]) .landing h2 {
+  background-image: linear-gradient(180deg, #fff 30%, #b9c0b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.landing .text-shimmer {
+  background-image: none;
+  animation: none;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--color-green-ink);
+}
+
+:root:not([data-theme="light"]) .landing .bg-surface.border-border {
+  background-color: rgba(12, 14, 12, 0.72);
+  border-color: rgba(186, 255, 114, 0.16);
+}
+
+/* ---------- Landing: typografia, nagłówki, przyciski ---------- */
+:root:has(.landing) {
+  --font-space: var(--font-outfit);
+}
+
+.landing h1,
+.landing h2 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.landing .text-shimmer {
+  -webkit-text-stroke: 0;
+  color: var(--color-green-ink);
+  text-shadow: 0 0 40px rgba(186, 255, 114, 0.35);
+}
+
+:root:not([data-theme="light"]) .landing h2 {
+  background-image: none;
+  color: var(--color-ink);
+}
+
+.landing h2 .accent {
+  color: var(--color-green-ink);
+}
+
+body:has(.landing) .btn-shine {
+  font-family: var(--font-outfit), var(--font-sans), sans-serif;
+  text-transform: none;
+  letter-spacing: 0;
+  border-radius: 12px;
+}
+
+body:has(.landing) .btn-shine.bg-green {
+  background-image: linear-gradient(135deg, #d4ffa4 0%, #baff72 45%, #8fd94a 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 14px 34px -12px rgba(186, 255, 114, 0.6);
+}
+
+:root:has(.landing)[data-theme="light"] {
+  --color-gold: #5f9f0f;
+  --color-gold-ink: #477e00;
+}
+
+.cursor-glow {
+  position: fixed;
+  left: -170px;
+  top: -170px;
+  z-index: 40;
+  width: 340px;
+  height: 340px;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(closest-side, rgba(186, 255, 114, 0.11), rgba(186, 255, 114, 0.04) 55%, transparent);
+  transition: opacity 0.3s ease;
+}
+
+/* Opinie: wybrana osoba pokazuje swój screen (bez JS). */
+.opinions:has(.opinion-tab:nth-of-type(1) input:checked) .opinion-slide:nth-of-type(1),
+.opinions:has(.opinion-tab:nth-of-type(2) input:checked) .opinion-slide:nth-of-type(2),
+.opinions:has(.opinion-tab:nth-of-type(3) input:checked) .opinion-slide:nth-of-type(3),
+.opinions:has(.opinion-tab:nth-of-type(4) input:checked) .opinion-slide:nth-of-type(4),
+.opinions:has(.opinion-tab:nth-of-type(5) input:checked) .opinion-slide:nth-of-type(5),
+.opinions:has(.opinion-tab:nth-of-type(6) input:checked) .opinion-slide:nth-of-type(6) {
+  display: block;
+}
+
+/* ---------- Landing: kontrast w trybie jasnym ----------
+   Limonka na bieli znika, więc ramki, tła ikon i poświaty biorą ciemniejszą zieleń.
+   Przyciski .btn-shine mają własny limonkowy gradient i zostają bez zmian. */
+:root:has(.landing)[data-theme="light"] {
+  --color-border: #c9cfdb;
+  --color-muted: #454e61;
+  --color-muted-2: #535c6f;
+  --color-green-ink: #356000;
+  --color-gold: #4f8a00;
+  --color-gold-ink: #356000;
+  --ambient-glow:
+    radial-gradient(80% 60% at 70% 20%, rgba(79, 138, 0, 0.07), transparent),
+    linear-gradient(rgba(10, 12, 18, 0.065) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(90deg, rgba(10, 12, 18, 0.065) 1px, transparent 1px) 0 0 / 56px 56px;
+}
+
+[data-theme="light"] .landing {
+  --color-green: #4f8a00;
+}
+
+[data-theme="light"] .landing .bg-green:not(.btn-shine) {
+  color: #fff;
+}
+
+[data-theme="light"] .landing .text-shimmer {
+  text-shadow: none;
+}
+
+[data-theme="light"] .landing .bg-border\/40 {
+  background-color: #e4e8ef;
+}
+
+/* Górny pasek: kolory zależne od motywu. */
+:root {
+  --nav-bg: rgb(10 10 10 / 0.95);
+  --nav-border: #2f3431;
+  --nav-text: #a7ada6;
+  --nav-ink: #f1f3ef;
+  --nav-hover: #191c1a;
+  --nav-accent: #baff72;
+  --nav-shadow: rgb(0 0 0 / 0.2);
+}
+
+[data-theme="light"] {
+  --nav-bg: rgb(255 255 255 / 0.95);
+  --nav-border: #c9cfdb;
+  --nav-text: #454e61;
+  --nav-ink: #0a0c12;
+  --nav-hover: #eef0f6;
+  --nav-accent: #356000;
+  --nav-shadow: rgb(10 12 18 / 0.1);
+}
+
+/* ---------- Landing: płynne przewijanie ----------
+   Animowany blur(90px), backdrop-filter na przyklejonych paskach i pulsujący
+   box-shadow wymuszały przerysowywanie dużych obszarów przy każdej klatce scrolla. */
+.landing .aurora-blob {
+  filter: none;
+  animation: none;
+  will-change: auto;
+  opacity: 0.7;
+  transform: scale(1.5);
+  -webkit-mask-image: radial-gradient(closest-side, #000, transparent);
+  mask-image: radial-gradient(closest-side, #000, transparent);
+}
+
+body:has(.landing) [class*="backdrop-blur"] {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+body:has(.landing) .glow-pulse {
+  animation: none;
+  box-shadow: 0 0 36px 3px rgba(186, 255, 98, 0.32);
 }

@@ -1,55 +1,42 @@
-import { Star } from "lucide-react";
-import { testimonials, testimonialsDisclaimer } from "@/content/site-content";
+import { instagramProof, testimonials, testimonialsDisclaimer } from "@/content/site-content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionAurora } from "@/components/ui/SectionAurora";
-import { Marquee } from "@/components/ui/Marquee";
+import { TestimonialTab } from "@/components/sections/TestimonialTab";
+import { TestimonialSlide } from "@/components/sections/TestimonialSlide";
 
-function TestimonialCard({
-  testimonial,
-}: {
-  testimonial: (typeof testimonials)[number];
-}) {
-  return (
-    <div className="w-80 shrink-0 rounded-2xl border border-border bg-surface p-6">
-      <div className="flex items-center gap-1 text-gold-ink">
-        {Array.from({ length: testimonial.rating }).map((_, i) => (
-          <Star key={i} size={14} fill="currentColor" strokeWidth={0} />
+export const Testimonials = () => (
+  <section id="opinie" className="relative scroll-mt-20 overflow-hidden py-[2.1875rem] sm:py-24">
+    <SectionAurora variant="right" />
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <SectionHeading
+        eyebrow="Opinie"
+        title="Co mówią członkowie społeczności."
+        accent="członkowie społeczności."
+        description={testimonialsDisclaimer}
+      />
+    </div>
+    <div className="opinions mx-auto mt-8 grid max-w-7xl gap-4 px-4 sm:mt-14 sm:px-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:items-start">
+      <fieldset className="flex min-w-0 gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0">
+        <legend className="sr-only">Wybierz opinię</legend>
+        {testimonials.map((item, i) => (
+          <TestimonialTab key={item.src} item={item} defaultChecked={i === 0} />
+        ))}
+      </fieldset>
+      <div className="min-w-0 rounded-2xl border border-green/30 bg-surface p-3 shadow-[0_0_70px_-30px] shadow-green/70 sm:p-5">
+        {testimonials.map((item) => (
+          <TestimonialSlide key={item.src} item={item} />
         ))}
       </div>
-      <p className="mt-4 text-xs leading-relaxed text-ink/90 sm:text-sm">
-        &ldquo;{testimonial.quote}&rdquo;
-      </p>
-      <div className="mt-5 flex items-center gap-3">
-        <span className="flex h-9 w-9 items-center justify-center rounded-full bg-green/15 text-xs font-semibold text-green-ink sm:text-sm">
-          {testimonial.initials}
-        </span>
-        <div>
-          <p className="text-[11px] text-muted sm:text-xs">{testimonial.role}</p>
-        </div>
-      </div>
     </div>
-  );
-}
-
-export function Testimonials() {
-  return (
-    <section className="relative overflow-hidden py-[2.1875rem] sm:py-24">
-      <SectionAurora variant="right" />
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionHeading
-          eyebrow="Opinie"
-          title="Co mówią członkowie społeczności."
-          description={testimonialsDisclaimer}
-        />
-      </div>
-
-      <div className="mt-8 sm:mt-14">
-        <Marquee>
-          {testimonials.map((t) => (
-            <TestimonialCard key={t.initials + t.role} testimonial={t} />
-          ))}
-        </Marquee>
-      </div>
-    </section>
-  );
-}
+    <p className="mt-6 text-center">
+      <a
+        href={instagramProof.testimonialsUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-sm font-semibold text-green-ink underline-offset-4 hover:underline"
+      >
+        {instagramProof.allTestimonials}
+      </a>
+    </p>
+  </section>
+);

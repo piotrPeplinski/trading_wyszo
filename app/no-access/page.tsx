@@ -10,12 +10,12 @@ import { SectionAurora } from "@/components/ui/SectionAurora";
 export const metadata: Metadata = {
   title: "Brak dostępu — Dziennik Tradera | JWFOREX",
   description:
-    "Dziennik Tradera jest częścią członkostwa w grupie JWFOREX. Zobacz, jak uzyskać dostęp.",
+    "Dziennik Tradera jest częścią członkostwa w grupie JW Trading. Zobacz, jak uzyskać dostęp.",
   robots: { index: false },
 };
 
 const STEPS = [
-  "Wykup dostęp do grupy JWFOREX na stronie z cennikiem.",
+  "Wykup dostęp do grupy JW Trading na stronie z cennikiem.",
   "Dołącz do serwera Discord, korzystając z zaproszenia, które otrzymasz po zakupie.",
   "Zaloguj się ponownie tym samym kontem Discord — dziennik odblokuje się automatycznie.",
 ];
@@ -40,7 +40,7 @@ const NoAccessPage = () => {
 
           <p className="mt-4 text-sm leading-relaxed text-muted">
             Rozpoznaliśmy Twoje konto Discord, ale nie należy ono do serwera
-            JWFOREX. Dziennik Tradera jest częścią członkostwa w grupie.
+            JW Trading. Dziennik Tradera jest częścią członkostwa w grupie.
           </p>
 
           <ol className="mt-6 flex flex-col gap-4 rounded-xl border border-border bg-surface-2 p-5">

@@ -6,10 +6,10 @@ import { InstagramIcon, LinkedinIcon } from "@/components/ui/SocialIcons";
 export function Footer() {
   return (
     <footer className="border-t border-border bg-bg-soft">
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14">
         <div className="flex flex-col gap-8 sm:flex-row sm:justify-between sm:gap-10">
           <div className="max-w-sm">
-            <a href="#top" className="flex items-center">
+            <a href="/#top" className="flex items-center">
               <Image
                 src="/jw-logo-mark.png"
                 alt={site.brand}
@@ -19,8 +19,8 @@ export function Footer() {
               />
             </a>
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              {site.tagline} — {site.community}. Uczymy samodzielnej analizy rynku, nie
-              sprzedajemy sygnałów.
+              {site.tagline} — {site.community}. Uczę samodzielnej analizy rynku, nie
+              sprzedaję sygnałów.
             </p>
             <div className="mt-5 flex items-center gap-4 text-sm text-muted">
               <a
@@ -47,7 +47,7 @@ export function Footer() {
                 {site.nav.map((item) => (
                   <li key={item.href}>
                     <a
-                      href={item.href}
+                      href={item.href.startsWith("#") ? `/${item.href}` : item.href}
                       className="text-sm text-muted transition-colors hover:text-green-ink"
                     >
                       {item.label}
