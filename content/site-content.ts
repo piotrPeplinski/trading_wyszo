@@ -345,10 +345,10 @@ export const system = {
     description:
       "Mój dziennik jest w każdym planie. Zapisujesz pozycje, masz kalendarz, statystyki i plan tradingowy, więc widzisz, co Ci działa, a co kosztuje Cię pieniądze.",
     image: {
-      src: "/landing/dziennik.webp",
-      alt: "Pulpit Dziennika Tradera: skuteczność, średnie RR i krzywa kapitału",
-      width: 1080,
-      height: 930,
+      src: "/landing/dziennik-pulpit.webp",
+      alt: "Pulpit Dziennika Tradera: 31 pozycji, win rate 51,9%, średnie RR 4,71 i krzywa kapitału",
+      width: 1138,
+      height: 738,
     },
   },
   response: {
